@@ -1,6 +1,6 @@
 <div dir="rtl" align="center">
 
-<a href="https://github.com/Afnnabdo101/opti-vision-ai" title="Click to open OPTI VISION AI"><img src="assets/afnan-profile-banner.svg" alt="AFNAN ABDO animated interactive banner" width="700"></a>
+<a href="https://github.com/Afnnabdo101/opti-vision-ai" title="Click to open OPTI VISION AI"><img src="assets/afnan-profile-banner.gif" alt="AFNAN ABDO animated interactive banner" width="700"></a>
 
 # مرحبًا، أنا أفنان عبده
 

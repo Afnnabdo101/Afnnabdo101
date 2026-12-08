@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>معاينة بانر أفنان</title>
+  <style>
+    :root { color-scheme: dark; --bg:#05030A; --panel:#110818; --purple:#8B5CF6; --lavender:#C084FC; --pink:#E879F9; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; display:grid; place-items:center; background:radial-gradient(circle at 50% 20%, #24103b 0, var(--bg) 48%, #020106 100%); color:#F0F6FC; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { width:min(1120px, 94vw); padding:28px; }
+    header { display:flex; justify-content:space-between; align-items:end; gap:18px; margin-bottom:18px; }
+    h1 { margin:0; font-size:clamp(22px,4vw,38px); }
+    p { color:#c9b9d8; margin:8px 0 0; }
+    .panel { background:rgba(17,8,24,.82); border:1px solid rgba(192,132,252,.28); border-radius:22px; padding:18px; box-shadow:0 20px 70px rgba(0,0,0,.45); }
+    .stage { min-height:260px; display:grid; place-items:center; overflow:hidden; border-radius:16px; background:#05030A; border:1px solid rgba(232,121,249,.22); }
+    object { display:block; width:min(100%, 1000px); height:auto; transition:width .2s ease; }
+    .controls { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    button, a { border:1px solid rgba(192,132,252,.55); background:#1b0f2a; color:#F0F6FC; border-radius:999px; padding:10px 16px; text-decoration:none; cursor:pointer; font:inherit; }
+    button:hover, a:hover { background:#291344; border-color:var(--lavender); }
+    label { color:#d9cbe8; display:flex; align-items:center; gap:8px; }
+    input { accent-color:var(--purple); }
+    .note { font-size:13px; color:#a995b9; margin-top:14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>معاينة بانر AFNAN ABDO</h1>
+        <p>حركة التدرجات والإضاءة والمسارات على خلفية أرجوانية داكنة.</p>
+      </div>
+      <a href="https://github.com/Afnnabdo101/Afnnabdo101" target="_blank" rel="noreferrer">فتح البروفايل</a>
+    </header>
+    <section class="panel">
+      <div class="stage"><object id="banner" data="assets/afnan-profile-banner.gif" type="image/gif" aria-label="بانر أفنان المتحرك"></object></div>
+      <div class="controls">
+        <button id="replay" type="button">إعادة تشغيل الحركة</button>
+        <label>الحجم <input id="size" type="range" min="55" max="100" value="100"></label>
+      </div>
+      <div class="note">المعاينة تستخدم نفس ملف SVG الموجود في البروفايل، والبانر في README قابل للنقر لفتح OPTI VISION AI.</div>
+    </section>
+  </main>
+  <script>
+    const object = document.getElementById('banner');
+    const replay = document.getElementById('replay');
+    const size = document.getElementById('size');
+    const source = object.data;
+    replay.addEventListener('click', () => { object.data = ''; requestAnimationFrame(() => object.data = source + '?replay=' + Date.now()); });
+    size.addEventListener('input', () => { object.style.width = size.value + '%'; });
+  </script>
+</body>
+</html>
