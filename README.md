@@ -1,10 +1,10 @@
 <div dir="rtl" align="center">
 
-<img src="assets/sky-header.gif" alt="سماء متحركة بنجوم وشمس" width="100%">
+<img src="assets/afnan-signature.gif" alt="رسمة هوية متحركة بنجوم وحرف A هندسي" width="100%">
 
 # مرحبًا، أنا أفنان عبده
 
-### أبني أفكارًا تقنية تجمع بين الذكاء الاصطناعي، الرؤية الحاسوبية، وتجارب الواجهات الحيوية
+### أبني أفكارًا تقنية تجمع بين الذكاء الاصطناعي، الرؤية الحاسوبية، وتجارب الواجهات الحيوية — وهذه الرسومات تعكس هويتي بدون صورة شخصية.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Afnnabdo101-071A2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Afnnabdo101)
 [![OPTI VISION AI](https://img.shields.io/badge/Project-OPTI%20VISION%20AI-58E6F2?style=for-the-badge&logo=python&logoColor=071A2B)](https://github.com/Afnnabdo101/opti-vision-ai)
@@ -12,7 +12,7 @@
 
 </div>
 
-<img src="assets/orbit.gif" alt="مدار متحرك" width="100%">
+<img src="assets/vision-network.gif" alt="شبكة بصرية وتقنية متحركة" width="100%">
 
 ## عني
 
