@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" role="img" aria-labelledby="title desc">
+  <title id="title">AFNAN ABDO profile banner</title>
+  <desc id="desc">Compact dark profile banner with A monogram, Python, computer vision, and Flutter themes</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071A2B"/><stop offset="1" stop-color="#172A52"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#58E6F2"/><stop offset=".55" stop-color="#8F7CFF"/><stop offset="1" stop-color="#B8F28B"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect x="3" y="3" width="894" height="204" rx="30" fill="url(#bg)" stroke="#58E6F2" stroke-opacity=".35" stroke-width="3"/>
+  <circle cx="766" cy="54" r="70" fill="#8F7CFF" opacity=".12" filter="url(#soft)"/>
+  <circle cx="812" cy="150" r="44" fill="#58E6F2" opacity=".1" filter="url(#soft)"/>
+  <g transform="translate(48 38)">
+    <rect width="134" height="134" rx="34" fill="#071A2B" stroke="url(#accent)" stroke-width="4"/>
+    <path d="M35 105 67 29l32 76M47 78h40" fill="none" stroke="#58E6F2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="67" cy="78" r="8" fill="#B8F28B"/>
+    <path d="M22 67h18M94 67h18" stroke="#FFB86B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="#B8F28B" opacity=".8">
+    <circle cx="238" cy="34" r="3"/><circle cx="286" cy="174" r="4"/><circle cx="742" cy="177" r="3"/><circle cx="844" cy="92" r="2"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#FFFFFF">
+    <text x="226" y="83" font-size="38" font-weight="700" letter-spacing="3">AFNAN ABDO</text>
+    <text x="229" y="119" font-size="16" fill="#58E6F2" letter-spacing="2">PYTHON • COMPUTER VISION • FLUTTER</text>
+    <text x="229" y="151" font-size="15" fill="#B8F28B">ذكاء اصطناعي • رؤية حاسوبية • تطبيقات حيوية</text>
+  </g>
+  <path d="M220 180 C350 140 440 198 540 164 S735 144 868 178" fill="none" stroke="#8F7CFF" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M220 187 C350 147 440 205 540 171 S735 151 868 185" fill="none" stroke="#58E6F2" stroke-width="1.5" stroke-linecap="round" opacity=".45"/>
+</svg>
