@@ -10,6 +10,8 @@
 [![OPTI VISION AI](https://img.shields.io/badge/Featured-OPTI%20VISION%20AI-58E6F2?style=for-the-badge&logo=python&logoColor=071A2B)](https://github.com/Afnnabdo101/opti-vision-ai)
 [![AFNOVA](https://img.shields.io/badge/Project-AFNOVA-8F7CFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Afnnabdo101/AFNOVA)
 
+[فتح OPTI VISION AI](https://github.com/Afnnabdo101/opti-vision-ai) · [فتح AFNOVA](https://github.com/Afnnabdo101/AFNOVA) · [Python](https://www.python.org/) · [Flutter](https://flutter.dev/)
+
 </div>
 
 <div align="center">
@@ -29,29 +31,39 @@
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="assets/official-icons/opencv.svg" width="150" alt="شعار OpenCV الرسمي">
+<a href="https://opencv.org/"><img src="assets/official-icons/opencv.svg" width="150" alt="شعار OpenCV الرسمي"></a>
 <h3>رؤية حاسوبية</h3>
 أستكشف تحليل الصور والقياسات ومعالم الوجه لخدمة أفكار تقنية مفيدة.
 </td>
 <td width="50%" align="center">
-<img src="assets/official-icons/python.svg" width="150" alt="شعار Python الرسمي">
+<a href="https://www.python.org/"><img src="assets/official-icons/python.svg" width="150" alt="شعار Python الرسمي"></a>
 <h3>تعلم آلي بـ Python</h3>
 أبني أساسًا واضحًا لطبقة التعلم الآلي ومعالجة البيانات والصور.
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<img src="assets/official-icons/flutter.svg" width="150" alt="شعار Flutter الرسمي">
+<a href="https://flutter.dev/"><img src="assets/official-icons/flutter.svg" width="150" alt="شعار Flutter الرسمي"></a>
 <h3>تطبيقات Flutter</h3>
 أحوّل النماذج والأفكار إلى تجارب هاتف عربية وسهلة الاستخدام.
 </td>
 <td width="50%" align="center">
-<img src="assets/official-icons/figma.svg" width="150" alt="شعار Figma الرسمي">
+<a href="https://www.figma.com/"><img src="assets/official-icons/figma.svg" width="150" alt="شعار Figma الرسمي"></a>
 <h3>واجهات حيوية</h3>
 أستخدم الحركة والألوان لتوضيح الحالة وتحسين التفاعل، لا للزينة فقط.
 </td>
 </tr>
 </table>
+
+<details>
+<summary>اضغط لعرض خطة OPTI VISION AI</summary>
+
+1. قياس PD وSegment Height.
+2. تحليل SPH وCYL وAXIS وADD.
+3. مقارنة العدسات حسب معامل الانكسار والاستخدام.
+4. اقتراح الإطارات وتجربة النظارات افتراضيًا.
+
+</details>
 
 ## ★ المشروع المميز: OPTI VISION AI
 
@@ -62,6 +74,13 @@
 - الحالة الحالية: توثيق وتصميمات واجهة، بينما التنفيذ الحقيقي للنماذج والتجربة الافتراضية مخطط للمرحلة التالية.
 
 [فتح مستودع OPTI VISION AI →](https://github.com/Afnnabdo101/opti-vision-ai)
+
+<details>
+<summary>اضغط لعرض حالات نموذج AFNOVA</summary>
+
+الاتصال، انتظار القبول، القبول، الرفض، النقل، الإيقاف المؤقت، المتابعة، الإلغاء، والإكمال.
+
+</details>
 
 ## ◇ مشروع آخر: AFNOVA
 
