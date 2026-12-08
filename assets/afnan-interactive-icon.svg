@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+  <title id="title">أيقونة أفنان التفاعلية</title>
+  <desc id="desc">عدسة تقنية وحرف A ومسارات ضوئية بهوية OPTI VISION AI</desc>
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#102E49"/><stop offset="1" stop-color="#071A2B"/></radialGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#58E6F2"/><stop offset=".55" stop-color="#8F7CFF"/><stop offset="1" stop-color="#B8F28B"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+      .orbit { transform-box: fill-box; transform-origin: center; animation: orbit 7s linear infinite; }
+      .spark { animation: blink 1.8s ease-in-out infinite alternate; }
+      @keyframes pulse { 0%,100% { opacity:.55; transform:scale(.96) } 50% { opacity:1; transform:scale(1.04) } }
+      @keyframes orbit { to { transform:rotate(360deg) } }
+      @keyframes blink { from { opacity:.25 } to { opacity:1 } }
+    </style>
+  </defs>
+  <rect x="8" y="8" width="344" height="344" rx="92" fill="url(#bg)" stroke="#58E6F2" stroke-opacity=".35" stroke-width="3"/>
+  <g class="spark" fill="#B8F28B">
+    <circle cx="54" cy="78" r="4"/><circle cx="304" cy="80" r="3"/><circle cx="75" cy="274" r="3"/><circle cx="294" cy="268" r="4"/>
+  </g>
+  <g class="orbit" fill="none" stroke-linecap="round">
+    <ellipse cx="180" cy="180" rx="136" ry="55" stroke="#8F7CFF" stroke-width="4"/>
+    <ellipse cx="180" cy="180" rx="136" ry="55" transform="rotate(60 180 180)" stroke="#58E6F2" stroke-opacity=".65" stroke-width="2"/>
+    <circle cx="316" cy="180" r="9" fill="#FFB86B" stroke="none"/>
+  </g>
+  <g class="pulse" filter="url(#glow)">
+    <circle cx="180" cy="180" r="88" fill="#071A2B" stroke="url(#lens)" stroke-width="8"/>
+    <ellipse cx="180" cy="180" rx="42" ry="72" fill="none" stroke="#8F7CFF" stroke-width="6"/>
+    <path d="M136 238 L180 112 L224 238 M153 195 H207" fill="none" stroke="#58E6F2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="180" cy="180" r="11" fill="#B8F28B"/>
+  </g>
+  <path d="M62 180h36M262 180h36M180 62v36M180 262v36" stroke="#58E6F2" stroke-opacity=".5" stroke-width="3"/>
+</svg>
