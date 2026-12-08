@@ -29,24 +29,24 @@
 <table>
 <tr>
 <td width="50%" align="center">
-<img src="assets/profile-stickers/vision.svg" width="150" alt="رسمة الرؤية الحاسوبية">
+<img src="assets/official-icons/opencv.svg" width="150" alt="شعار OpenCV الرسمي">
 <h3>رؤية حاسوبية</h3>
 أستكشف تحليل الصور والقياسات ومعالم الوجه لخدمة أفكار تقنية مفيدة.
 </td>
 <td width="50%" align="center">
-<img src="assets/profile-stickers/python.svg" width="150" alt="رسمة Python">
+<img src="assets/official-icons/python.svg" width="150" alt="شعار Python الرسمي">
 <h3>تعلم آلي بـ Python</h3>
 أبني أساسًا واضحًا لطبقة التعلم الآلي ومعالجة البيانات والصور.
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<img src="assets/profile-stickers/flutter.svg" width="150" alt="رسمة Flutter">
+<img src="assets/official-icons/flutter.svg" width="150" alt="شعار Flutter الرسمي">
 <h3>تطبيقات Flutter</h3>
 أحوّل النماذج والأفكار إلى تجارب هاتف عربية وسهلة الاستخدام.
 </td>
 <td width="50%" align="center">
-<img src="assets/profile-stickers/interface.svg" width="150" alt="رسمة تصميم الواجهات">
+<img src="assets/official-icons/figma.svg" width="150" alt="شعار Figma الرسمي">
 <h3>واجهات حيوية</h3>
 أستخدم الحركة والألوان لتوضيح الحالة وتحسين التفاعل، لا للزينة فقط.
 </td>
