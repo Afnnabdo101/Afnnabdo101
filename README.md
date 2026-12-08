@@ -1,10 +1,12 @@
 <div dir="rtl" align="center">
 
-<a href="https://github.com/Afnnabdo101/opti-vision-ai" title="افتح مشروع OPTI VISION AI"><img src="assets/afnan-profile-banner.svg" alt="بانر أفنان" width="700"></a>
+<a href="https://github.com/Afnnabdo101/opti-vision-ai" title="Click to open OPTI VISION AI"><img src="assets/afnan-profile-banner.svg" alt="AFNAN ABDO animated interactive banner" width="700"></a>
 
 # مرحبًا، أنا أفنان عبده
 
 ### طالب ومطور مهتم بالذكاء الاصطناعي، الرؤية الحاسوبية، وتطبيقات Flutter
+
+اضغط على البانر العلوي لفتح مشروع OPTI VISION AI.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Afnnabdo101-071A2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Afnnabdo101)
 [![OPTI VISION AI](https://img.shields.io/badge/Featured-OPTI%20VISION%20AI-58E6F2?style=for-the-badge&logo=python&logoColor=071A2B)](https://github.com/Afnnabdo101/opti-vision-ai)
@@ -16,7 +18,7 @@
 
 <div align="center">
 
-[![تعريف متحرك](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2800&pause=900&color=58E6F2&center=true&vCenter=true&width=760&lines=أتعلم+وأبني+بخطوات+واضحة;Python+للذكاء+الاصطناعي;Flutter+لتجارب+تطبيقات+الهاتف;أصمم+واجهات+تتحرك+بمعنى)](https://github.com/Afnnabdo101)
+[![Animated introduction](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2800&pause=900&color=58E6F2&center=true&vCenter=true&width=760&lines=I+learn+by+building;Python+for+machine+learning;Flutter+for+mobile+experiences;Interfaces+with+purpose)](https://github.com/Afnnabdo101)
 
 </div>
 
