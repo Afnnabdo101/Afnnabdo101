@@ -22,6 +22,19 @@
 
 </div>
 
+## ◉ النشاط والوصول
+
+<div align="center">
+
+<a href="https://github.com/Afnnabdo101"><img src="https://komarev.com/ghpvc/?username=Afnnabdo101&label=Profile%20views&color=8B5CF6&style=for-the-badge" alt="عدد زيارات البروفايل"></a>
+
+<a href="https://github.com/Afnnabdo101?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Afnnabdo101&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&theme=github_dark&title_color=C084FC&icon_color=58A6FF&text_color=F0F6FC&bg_color=0D1117" alt="إحصائيات نشاط GitHub" height="170"></a>
+<a href="https://github.com/Afnnabdo101?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afnnabdo101&layout=compact&hide_border=true&langs_count=8&theme=github_dark&title_color=C084FC&text_color=F0F6FC&bg_color=0D1117" alt="أكثر اللغات استخدامًا" height="170"></a>
+
+</div>
+
+> ملاحظة: الإحصائيات تعتمد على النشاط العام في GitHub، ولا تعرض محتوى المستودعات الخاصة.
+
 ## ✦ عني
 
 أنا **أفنان عبده**. أحب تحويل الفكرة إلى تجربة واضحة تبدأ من فهم المشكلة وتنتهي بواجهة سهلة الاستخدام. أتعلم حاليًا كيف أجمع بين التعلم الآلي، الرؤية الحاسوبية، وتطوير تطبيقات الهاتف.
