@@ -46,24 +46,24 @@
 <table>
 <tr>
 <td width="50%" align="center">
-<a href="https://opencv.org/"><img src="assets/official-icons/opencv.svg" width="150" alt="شعار OpenCV الرسمي"></a>
+<a href="https://opencv.org/"><img src="assets/animated-icons/opencv.svg" width="150" alt="شعار OpenCV الرسمي"></a>
 <h3>رؤية حاسوبية</h3>
 أستكشف تحليل الصور والقياسات ومعالم الوجه لخدمة أفكار تقنية مفيدة.
 </td>
 <td width="50%" align="center">
-<a href="https://www.python.org/"><img src="assets/official-icons/python.svg" width="150" alt="شعار Python الرسمي"></a>
+<a href="https://www.python.org/"><img src="assets/animated-icons/python.svg" width="150" alt="شعار Python الرسمي"></a>
 <h3>تعلم آلي بـ Python</h3>
 أبني أساسًا واضحًا لطبقة التعلم الآلي ومعالجة البيانات والصور.
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-<a href="https://flutter.dev/"><img src="assets/official-icons/flutter.svg" width="150" alt="شعار Flutter الرسمي"></a>
+<a href="https://flutter.dev/"><img src="assets/animated-icons/flutter.svg" width="150" alt="شعار Flutter الرسمي"></a>
 <h3>تطبيقات Flutter</h3>
 أحوّل النماذج والأفكار إلى تجارب هاتف عربية وسهلة الاستخدام.
 </td>
 <td width="50%" align="center">
-<a href="https://www.figma.com/"><img src="assets/official-icons/figma.svg" width="150" alt="شعار Figma الرسمي"></a>
+<a href="https://www.figma.com/"><img src="assets/animated-icons/figma.svg" width="150" alt="شعار Figma الرسمي"></a>
 <h3>واجهات حيوية</h3>
 أستخدم الحركة والألوان لتوضيح الحالة وتحسين التفاعل، لا للزينة فقط.
 </td>
