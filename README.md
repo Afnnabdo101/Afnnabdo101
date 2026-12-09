@@ -8,9 +8,9 @@
 
 اضغط على البانر العلوي لفتح مشروع OPTI VISION AI.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Afnnabdo101-071A2B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Afnnabdo101)
-[![OPTI VISION AI](https://img.shields.io/badge/Featured-OPTI%20VISION%20AI-58E6F2?style=for-the-badge&logo=python&logoColor=071A2B)](https://github.com/Afnnabdo101/opti-vision-ai)
-[![AFNOVA](https://img.shields.io/badge/Project-AFNOVA-8F7CFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Afnnabdo101/AFNOVA)
+[![GitHub](https://img.shields.io/badge/GitHub-Afnnabdo101-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Afnnabdo101)
+[![OPTI VISION AI](https://img.shields.io/badge/Featured-OPTI%20VISION%20AI-58A6FF?style=for-the-badge&logo=python&logoColor=071A2B)](https://github.com/Afnnabdo101/opti-vision-ai)
+[![AFNOVA](https://img.shields.io/badge/Project-AFNOVA-BC8CFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Afnnabdo101/AFNOVA)
 
 [فتح OPTI VISION AI](https://github.com/Afnnabdo101/opti-vision-ai) · [فتح AFNOVA](https://github.com/Afnnabdo101/AFNOVA) · [Python](https://www.python.org/) · [Flutter](https://flutter.dev/)
 
@@ -18,7 +18,7 @@
 
 <div align="center">
 
-[![Animated introduction](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2800&pause=900&color=58E6F2&center=true&vCenter=true&width=760&lines=I+learn+by+building;Python+for+machine+learning;Flutter+for+mobile+experiences;Interfaces+with+purpose)](https://github.com/Afnnabdo101)
+[![Animated introduction](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=I+learn+by+building;Python+for+machine+learning;Flutter+for+mobile+experiences;Interfaces+with+purpose)](https://github.com/Afnnabdo101)
 
 </div>
 
@@ -26,14 +26,22 @@
 
 <div align="center">
 
-<a href="https://github.com/Afnnabdo101"><img src="https://komarev.com/ghpvc/?username=Afnnabdo101&label=Profile%20views&color=8B5CF6&style=for-the-badge" alt="عدد زيارات البروفايل"></a>
+<a href="https://github.com/Afnnabdo101"><img src="https://komarev.com/ghpvc/?username=Afnnabdo101&label=Profile%20views&color=BC8CFF&style=for-the-badge" alt="عدد زيارات البروفايل"></a>
 
-<a href="https://github.com/Afnnabdo101?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Afnnabdo101&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&theme=github_dark&title_color=C084FC&icon_color=58A6FF&text_color=F0F6FC&bg_color=0D1117" alt="إحصائيات نشاط GitHub" height="170"></a>
-<a href="https://github.com/Afnnabdo101?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afnnabdo101&layout=compact&hide_border=true&langs_count=8&theme=github_dark&title_color=C084FC&text_color=F0F6FC&bg_color=0D1117" alt="أكثر اللغات استخدامًا" height="170"></a>
+<a href="https://github.com/Afnnabdo101?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Afnnabdo101&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&theme=github_dark&title_color=BC8CFF&icon_color=58A6FF&text_color=F0F6FC&bg_color=0D1117" alt="إحصائيات نشاط GitHub" height="170"></a>
+<a href="https://github.com/Afnnabdo101?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afnnabdo101&layout=compact&hide_border=true&langs_count=8&theme=github_dark&title_color=BC8CFF&text_color=F0F6FC&bg_color=0D1117" alt="أكثر اللغات استخدامًا" height="170"></a>
 
 </div>
 
 > ملاحظة: الإحصائيات تعتمد على النشاط العام في GitHub، ولا تعرض محتوى المستودعات الخاصة.
+
+## ◈ الهوية البصرية
+
+<div align="center">
+
+`#0D1117` كحلي داكن   `#58A6FF` سماوي   `#BC8CFF` بنفسجي   `#3FB950` أخضر   `#D29922` برتقالي
+
+</div>
 
 ## ✦ عني
 
