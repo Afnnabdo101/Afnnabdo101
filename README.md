@@ -1,38 +1,38 @@
 <div align="center">
 
-<img src="assets/afnan-hero-banner.svg" alt="أفنان عبده — مطور مهتم بـ Python والرؤية الحاسوبية وFlutter" width="880">
+<img src="assets/afnan-hero-banner.svg" alt="Afnan Abdo — Developer interested in Python, Computer Vision, and Flutter" width="880">
 
 <a href="https://github.com/Afnnabdo101"><img src="https://img.shields.io/badge/GitHub-Afnnabdo101-0D1117?style=for-the-badge&logo=github&logoColor=58E6F2" alt="GitHub"></a>
 <a href="https://github.com/Afnnabdo101?tab=followers"><img src="https://img.shields.io/github/followers/Afnnabdo101?style=for-the-badge&logo=github&label=Followers&color=8B5CF6&labelColor=0D1117" alt="GitHub followers"></a>
 <img src="https://komarev.com/ghpvc/?username=Afnnabdo101&label=PROFILE%20VIEWS&color=58E6F2&style=for-the-badge" alt="Profile views">
 
-# ✨ مرحبًا، أنا أفنان عبده
+# ✨ Hi, I'm Afnan Abdo
 
-**أنا طالبة تقنية معلومات، مهتمة بالذكاء الاصطناعي والرؤية الحاسوبية وتطوير التطبيقات.**
+**I'm an Information Technology student interested in artificial intelligence, computer vision, and application development.**
 
-أحب تحويل الأفكار إلى تجارب رقمية واضحة، وأطوّر مهاراتي في Python وC# وFlutter، مع اهتمام خاص بتصميم الواجهات وتجربة المستخدم.
+I enjoy turning ideas into clear digital experiences. I'm continuously developing my skills in Python, C#, and Flutter, with a special interest in interface design and user experience.
 
-<a href="#عنّي"><img src="https://img.shields.io/badge/✦_عنّي-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="عنّي"></a>
-<a href="#مجالات-عملي"><img src="https://img.shields.io/badge/⌘_مجالات_عملي-0D1117?style=for-the-badge&labelColor=0D1117&color=8B5CF6" alt="مجالات عملي"></a>
-<a href="#المشاريع-المميزة"><img src="https://img.shields.io/badge/🚀_المشاريع_المميزة-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="المشاريع المميزة"></a>
-<a href="#الأدوات-والتقنيات"><img src="https://img.shields.io/badge/⚙_الأدوات-0D1117?style=for-the-badge&labelColor=0D1117&color=8B5CF6" alt="الأدوات"></a>
-<a href="#مختبر-المساهمات-والألعاب"><img src="https://img.shields.io/badge/🎮_مختبر_الألعاب-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="مختبر الألعاب"></a>
+<a href="#about-me"><img src="https://img.shields.io/badge/✦_About_Me-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="About me"></a>
+<a href="#areas-of-interest"><img src="https://img.shields.io/badge/⌘_Areas_of_Interest-0D1117?style=for-the-badge&labelColor=0D1117&color=8B5CF6" alt="Areas of interest"></a>
+<a href="#المشاريع-المميزة"><img src="https://img.shields.io/badge/🚀_Featured_Projects-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="Featured projects"></a>
+<a href="#tools-and-technologies"><img src="https://img.shields.io/badge/⚙_Tools_&_Technologies-0D1117?style=for-the-badge&labelColor=0D1117&color=8B5CF6" alt="Tools and technologies"></a>
+<a href="#contribution-and-arcade-lab"><img src="https://img.shields.io/badge/🎮_Arcade_Lab-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="Arcade lab"></a>
 
 </div>
 
 ---
 
-## عنّي
+## About Me
 
-أتعلم وأطوّر من خلال بناء المشاريع والتجربة العملية. يهمني أن تكون الفكرة مفهومة، والواجهة سهلة الاستخدام، والكود منظمًا وقابلًا للتطوير.
+I learn and grow by building projects and gaining hands-on experience. I care about making ideas easy to understand, interfaces intuitive to use, and code organized and maintainable.
 
-أركّز حاليًا على البرمجة، والرؤية الحاسوبية، وتطبيقات الهاتف، وأوثّق تقدّم مشاريعي وما تم تنفيذه فعلًا.
+I'm currently focusing on programming, computer vision, and mobile application development. I also document my project progress and the features that have actually been implemented.
 
-## مجالات عملي
+## Areas of Interest
 
-<img src="assets/skills-neon-grid.svg" alt="مجالات وتقنيات العمل ببطاقات منفصلة وإطارات نيون متحركة" width="100%">
+<img src="assets/skills-neon-grid.svg" alt="Areas of interest and technologies displayed in separate cards with animated neon frames" width="100%">
 
-<sub>مجالات وتقنيات أعمل بها أو أستكشفها ضمن مشاريعي؛ والبطاقات لا تمثل تقييمًا لمستوى الاحتراف.</sub>
+<sub>These are areas and technologies I work with or explore in my projects. The cards are not intended to represent a professional skill-level assessment.</sub>
 
 ## المشاريع المميزة
 
@@ -78,7 +78,7 @@
   </tr>
 </table>
 
-## الأدوات والتقنيات
+## Tools and Technologies
 
 <div align="center">
 
@@ -86,7 +86,7 @@
 
 </div>
 
-## نشاطي على GitHub
+## GitHub Activity
 
 <div align="center">
 
@@ -99,11 +99,11 @@
 
 </div>
 
-## مختبر المساهمات والألعاب
+## Contribution and Arcade Lab
 
 <div align="center">
 
-**مساحة تفاعلية بطابع Arcade تجمع البرمجة والتجربة والألعاب المصغّرة.**
+**An interactive, arcade-inspired space combining programming, experimentation, and mini-games.**
 
 <a href="https://afnnabdo101.github.io/Afnnabdo101/games/contribution-arcade.html">
   <img src="assets/contribution-arcade-lab.svg" alt="Contribution Arcade — interactive games lab" width="100%">
@@ -112,7 +112,7 @@
 <a href="https://afnnabdo101.github.io/Afnnabdo101/games/contribution-arcade.html"><img src="https://img.shields.io/badge/PLAY-ARCADE-BC8CFF?style=for-the-badge&logo=github&labelColor=0D1117" alt="Launch arcade"></a>
 <a href="games/contribution-arcade.html"><img src="https://img.shields.io/badge/VIEW-SOURCE-58E6F2?style=for-the-badge&labelColor=0D1117" alt="View arcade source"></a>
 
-<sub>الألعاب عناصر تفاعلية مستقلة، أما الإحصائيات والعدادات فتعرض بيانات GitHub أو الزيارات عند توفر الخدمة.</sub>
+<sub>The games are standalone interactive elements. Statistics and counters display GitHub or visit data when the relevant service is available.</sub>
 
 </div>
 
@@ -120,9 +120,9 @@
 
 <div align="center">
 
-### شكرًا لزيارتك 💜
+### Thanks for visiting 💜
 
-**أتعلم باستمرار، وأبني أفكاري خطوة بخطوة.**
+**Always learning, building ideas one step at a time.**
 
 <a href="https://github.com/Afnnabdo101"><img src="https://img.shields.io/badge/LET'S_CONNECT-Afnnabdo101-0D1117?style=for-the-badge&logo=github&logoColor=58E6F2" alt="Connect on GitHub"></a>
 
