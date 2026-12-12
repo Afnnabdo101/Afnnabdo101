@@ -1,80 +1,91 @@
 <div align="center">
 
-<a href="https://github.com/Afnnabdo101" title="زيارة ملف أفنان على GitHub">
-  <img src="assets/afnan-hero-banner.svg" alt="أفنان عبده — مطور مهتم بـ Python والرؤية الحاسوبية وFlutter" width="880">
-</a>
-
-<br>
+<img src="assets/afnan-profile-banner.gif" alt="AFNAN ABDO — Python, Computer Vision, C#, Flutter, UI/UX" width="100%">
 
 <a href="https://github.com/Afnnabdo101"><img src="https://img.shields.io/badge/GitHub-Afnnabdo101-0D1117?style=for-the-badge&logo=github&logoColor=58E6F2" alt="GitHub"></a>
-<a href="https://github.com/Afnnabdo101?tab=followers"><img src="https://img.shields.io/github/followers/Afnnabdo101?label=FOLLOWERS&style=for-the-badge&color=388BFD&labelColor=0D1117&logo=github" alt="GitHub followers"></a>
+<a href="https://github.com/Afnnabdo101?tab=followers"><img src="https://img.shields.io/github/followers/Afnnabdo101?style=for-the-badge&logo=github&label=Followers&color=8B5CF6&labelColor=0D1117" alt="GitHub followers"></a>
+<img src="https://komarev.com/ghpvc/?username=Afnnabdo101&label=PROFILE%20VIEWS&color=58E6F2&style=for-the-badge" alt="Profile views">
 
-# مرحبًا، أنا أفنان عبده
+# ✨ مرحبًا، أنا أفنان عبده
 
-**طالب تقنية معلومات ومطور مهتم ببناء حلول برمجية تجمع بين الذكاء الاصطناعي وتجربة المستخدم.**
+**طالب تقنية معلومات ومطور مهتم بالذكاء الاصطناعي، والرؤية الحاسوبية، وتطوير التطبيقات.**
 
-أتعلم من خلال تنفيذ المشاريع والتجربة المستمرة، وأهتم بـ **Python** والرؤية الحاسوبية، وتطوير تطبيقات **Flutter**، وبرمجة **C#**.
+أحب تحويل الأفكار إلى تجارب رقمية واضحة، وأعمل على تطوير مهاراتي في Python وC# وFlutter، مع اهتمام خاص بتصميم الواجهات وتجربة المستخدم.
 
-[المشاريع](#المشاريع) · [المهارات](#المهارات-والأدوات) · [إحصائيات GitHub](#نشاطي-على-github)
+[عنّي](#عنّي) · [مجالات عملي](#مجالات-عملي) · [المشاريع المميزة](#المشاريع-المميزة) · [الأدوات](#الأدوات-والتقنيات) · [مختبر الألعاب](#مختبر-المساهمات-والألعاب)
 
 </div>
 
 ---
 
-## نبذة عني
+## عنّي
 
-أهتم بتحويل الأفكار إلى نماذج واضحة يمكن تطويرها واختبارها. أركز على كتابة شيفرة منظمة، وتصميم واجهات سهلة الاستخدام، وتوثيق مراحل العمل بوضوح.
+أتعلم وأطوّر من خلال بناء المشاريع والتجربة العملية. يهمني أن تكون الفكرة مفهومة، والواجهة سهلة الاستخدام، والكود منظمًا وقابلًا للتطوير.
 
-أعمل حاليًا على تطوير مهاراتي ومشاريعي في مجالات البرمجة والرؤية الحاسوبية وتجربة المستخدم.
+أركّز حاليًا على البرمجة، والرؤية الحاسوبية، وتطبيقات الهاتف، وأوثّق تقدّم مشاريعي وما تم تنفيذه فعلًا.
 
-## المشاريع
+## مجالات عملي
 
-### 1. AFNOVA
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="48" alt="OpenCV">
+      <br><strong>الرؤية الحاسوبية</strong>
+      <br><sub>معالجة الصور وتحليلها</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python">
+      <br><strong>Python</strong>
+      <br><sub>البرمجة والذكاء الاصطناعي</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" width="64" alt="C sharp and .NET">
+      <br><strong>C# و .NET</strong>
+      <br><sub>تطوير البرمجيات</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=flutter,figma&theme=dark" width="64" alt="Flutter and Figma">
+      <br><strong>Flutter و UI/UX</strong>
+      <br><sub>تطبيقات الهاتف وتصميم التجربة</sub>
+    </td>
+  </tr>
+</table>
 
-**نموذج تفاعلي لتجربة نقل الملفات بين الأجهزة.**
+## المشاريع المميزة
 
-واجهة عربية توضّح رحلة الملف من الاختيار إلى القبول، ثم محاكاة التقدم والإيقاف والاستكمال. صُممت التجربة لتكون واضحة ومتجاوبة مع الجوال والكمبيوتر.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Afnnabdo101/opti-vision-ai">
+        <img src="https://raw.githubusercontent.com/Afnnabdo101/opti-vision-ai/main/assets/banners/opti-vision-hero.png" alt="OPTI VISION AI project preview" width="100%">
+      </a>
+      <h3>👓 OPTI VISION AI</h3>
+      <p><strong>منصة تصورية للقياسات البصرية وتحليل وصفات النظر واستكشاف العدسات.</strong></p>
+      <p>تجمع فكرة المشروع بين قياسات PD وSegment Height، وبيانات وصفة النظر، ومقارنة العدسات والإطارات، والتصور المستقبلي لتجربة النظارات افتراضيًا.</p>
+      <p><sub>الحالة: توثيق وتصميم وتصوّرات. وحدات التحليل والقياس والتجربة الحية ما زالت ضمن مراحل التطوير.</sub></p>
+      <p><sub>Python · OpenCV · Flutter · Computer Vision</sub></p>
+      <a href="https://github.com/Afnnabdo101/opti-vision-ai">استكشف المشروع ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://afnnabdo101.github.io/AFNOVA/">
+        <img src="https://raw.githubusercontent.com/Afnnabdo101/AFNOVA/main/assets/afnova-banner.gif" alt="AFNOVA project preview" width="100%">
+      </a>
+      <h3>🚀 AFNOVA</h3>
+      <p><strong>نموذج تفاعلي يوضح رحلة نقل الملفات بين الأجهزة.</strong></p>
+      <p>واجهة عربية تحاكي اختيار الملف، وتحديد الوجهة، والقبول، ومتابعة التقدم أو إيقافه واستكماله، بتجربة متجاوبة مع مختلف الشاشات.</p>
+      <p><sub>الحالة: نموذج واجهة ومحاكاة تفاعلية؛ نقل الملفات الحقيقي والاتصال بين الأجهزة لم يُنفّذا بعد.</sub></p>
+      <p><sub>HTML · CSS · JavaScript · Flutter (مخطط)</sub></p>
+      <a href="https://afnnabdo101.github.io/AFNOVA/">جرّب النموذج ↗</a> ·
+      <a href="https://github.com/Afnnabdo101/AFNOVA">المستودع ↗</a>
+    </td>
+  </tr>
+</table>
 
-- **المتاح حاليًا:** نموذج واجهة تفاعلي ومحاكاة محلية لتدفق النقل.
-- **ما لم يُنفّذ بعد:** نقل الملفات الحقيقي، واتصال الأجهزة، وتطبيق Android.
-- **التقنيات والاتجاه المستقبلي:** HTML وCSS وJavaScript، مع خطة لتطبيق Android باستخدام Flutter وDart.
+## الأدوات والتقنيات
 
 <div align="center">
 
-<a href="https://afnnabdo101.github.io/AFNOVA/"><img src="https://img.shields.io/badge/Live_Demo-جرّب_النموذج-5EE4FF?style=for-the-badge&labelColor=080F26" alt="تجربة AFNOVA"></a>
-<a href="https://github.com/Afnnabdo101/AFNOVA"><img src="https://img.shields.io/badge/Source-Private_Repository-AD8BFF?style=for-the-badge&labelColor=080F26" alt="مستودع AFNOVA الخاص"></a>
-
-</div>
-
-### 2. OPTI VISION AI
-
-**تصور لمنصة تساعد في تنظيم القياسات البصرية ومراجعة وصفات النظر واستكشاف خيارات العدسات.**
-
-يركز المشروع على رحلة تبدأ بقياسات مثل PD وارتفاع العدسة، مرورًا بعرض قيم وصفة النظر، ثم مقارنة العدسات والإطارات، وصولًا إلى تصور تجربة النظارات افتراضيًا.
-
-- **المتاح حاليًا:** توثيق المشروع، وتصميم الواجهات، والتصورات والمخططات.
-- **ما لم يُنفّذ بعد:** القياس الفعلي بالكاميرا، والتحليل الذكي للوصفات، والتوصيات الآلية، وتجربة النظارات الحية.
-- **التقنيات المستهدفة:** Python للرؤية الحاسوبية والتعلم الآلي، وFlutter لتطبيق الهاتف.
-
-<div align="center">
-
-<a href="https://github.com/Afnnabdo101/opti-vision-ai"><img src="https://img.shields.io/badge/Project-Private_Repository-8F7CFF?style=for-the-badge&labelColor=071A2B" alt="مستودع OPTI VISION AI الخاص"></a>
-
-</div>
-
-> ملاحظة: روابط المستودعات الخاصة لا تكون متاحة للزوار إلا إذا مُنحوا صلاحية الوصول. أزرار العرض أعلاه توضّح ذلك لتجنب الروابط المربكة.
-
-## المهارات والأدوات
-
-أستخدم هذه التقنيات في التعلم وبناء النماذج والمشاريع:
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cs,dotnet,flutter,dart,figma,git,github,html,css,js&theme=dark" alt="Python, C sharp, .NET, Flutter, Dart, Figma, Git, GitHub, HTML, CSS, JavaScript">
-
-<br>
-
-<img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://skillicons.dev/icons?i=python,opencv,cs,dotnet,flutter,dart,figma,html,css,js,git,github,vscode&theme=dark" alt="Python, OpenCV, C sharp, .NET, Flutter, Dart, Figma, HTML, CSS, JavaScript, Git, GitHub, VS Code">
 
 </div>
 
@@ -83,32 +94,28 @@
 <div align="center">
 
 <a href="https://github.com/Afnnabdo101?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api?username=Afnnabdo101&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&theme=github_dark&title_color=BC8CFF&icon_color=58E6F2&text_color=F0F6FC&bg_color=0D1117" alt="إحصائيات GitHub" height="170">
+  <img src="https://github-readme-stats.vercel.app/api?username=Afnnabdo101&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&theme=github_dark&title_color=BC8CFF&icon_color=58E6F2&text_color=F0F6FC&bg_color=0D1117" alt="GitHub statistics" height="165">
 </a>
 <a href="https://github.com/Afnnabdo101?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afnnabdo101&layout=compact&hide_border=true&langs_count=8&theme=github_dark&title_color=BC8CFF&text_color=F0F6FC&bg_color=0D1117" alt="اللغات الأكثر ظهورًا في المستودعات العامة" height="170">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afnnabdo101&layout=compact&hide_border=true&langs_count=7&theme=github_dark&title_color=BC8CFF&text_color=F0F6FC&bg_color=0D1117" alt="Most used languages in public repositories" height="165">
 </a>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=Afnnabdo101&label=PROFILE%20VIEWS&color=58E6F2&style=flat-square" alt="عدد زيارات الملف">
 
 </div>
 
-## مختبر المساهمات
-
-مساحة تفاعلية بطابع ألعاب، مستوحاة من فكرة تحويل نشاط البرمجة والتعلم إلى تجربة مرئية. هذا القسم تجريبي وترفيهي، ولا يمثل مستوى مهارة أو نقاط إنجاز فعلية.
+## مختبر المساهمات والألعاب
 
 <div align="center">
 
+**مساحة تفاعلية بطابع Arcade تجمع البرمجة والتجربة والألعاب المصغّرة.**
+
 <a href="https://htmlpreview.github.io/?https://github.com/Afnnabdo101/Afnnabdo101/blob/main/games/contribution-arcade.html">
-  <img src="assets/contribution-arcade-lab.svg" alt="مختبر المساهمات التفاعلي" width="880">
+  <img src="assets/contribution-arcade-lab.svg" alt="Contribution Arcade — interactive games lab" width="100%">
 </a>
 
-<br>
+<a href="https://htmlpreview.github.io/?https://github.com/Afnnabdo101/Afnnabdo101/blob/main/games/contribution-arcade.html"><img src="https://img.shields.io/badge/PLAY-ARCADE-BC8CFF?style=for-the-badge&logo=github&labelColor=0D1117" alt="Launch arcade"></a>
+<a href="games/contribution-arcade.html"><img src="https://img.shields.io/badge/VIEW-SOURCE-58E6F2?style=for-the-badge&labelColor=0D1117" alt="View arcade source"></a>
 
-<a href="https://htmlpreview.github.io/?https://github.com/Afnnabdo101/Afnnabdo101/blob/main/games/contribution-arcade.html"><img src="https://img.shields.io/badge/PLAY-Contribution_Arcade-3FB950?style=for-the-badge&labelColor=0D1117" alt="تشغيل مختبر المساهمات"></a>
-<a href="games/contribution-arcade.html"><img src="https://img.shields.io/badge/VIEW-Source_Code-BC8CFF?style=for-the-badge&labelColor=0D1117" alt="عرض مصدر اللعبة"></a>
+<sub>الألعاب عناصر تفاعلية مستقلة، أما الإحصائيات والعدادات فتعرض بيانات GitHub أو الزيارات عند توفر الخدمة.</sub>
 
 </div>
 
@@ -116,8 +123,10 @@
 
 <div align="center">
 
-**أتعلم باستمرار، وأبني خطوة بخطوة.**
+### شكرًا لزيارتك 💜
 
-<a href="https://github.com/Afnnabdo101"><img src="https://img.shields.io/badge/تواصل_معي-GitHub-58E6F2?style=for-the-badge&logo=github&logoColor=0D1117" alt="التواصل عبر GitHub"></a>
+**أتعلم باستمرار، وأبني أفكاري خطوة بخطوة.**
+
+<a href="https://github.com/Afnnabdo101"><img src="https://img.shields.io/badge/LET'S_CONNECT-Afnnabdo101-0D1117?style=for-the-badge&logo=github&logoColor=58E6F2" alt="Connect on GitHub"></a>
 
 </div>
