@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/afnan-profile-banner.gif" alt="AFNAN ABDO — Python, Computer Vision, C#, Flutter, UI/UX" width="100%">
+<img src="assets/afnan-hero-banner.svg" alt="أفنان عبده — مطور مهتم بـ Python والرؤية الحاسوبية وFlutter" width="880">
 
 <a href="https://github.com/Afnnabdo101"><img src="https://img.shields.io/badge/GitHub-Afnnabdo101-0D1117?style=for-the-badge&logo=github&logoColor=58E6F2" alt="GitHub"></a>
 <a href="https://github.com/Afnnabdo101?tab=followers"><img src="https://img.shields.io/github/followers/Afnnabdo101?style=for-the-badge&logo=github&label=Followers&color=8B5CF6&labelColor=0D1117" alt="GitHub followers"></a>
