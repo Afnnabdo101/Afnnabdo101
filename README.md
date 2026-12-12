@@ -47,7 +47,9 @@ I'm currently focusing on programming, computer vision, and mobile application d
       <p>تجمع فكرة المشروع بين قياسات PD وSegment Height، وبيانات وصفة النظر، ومقارنة العدسات والإطارات، والتصور المستقبلي لتجربة النظارات افتراضيًا.</p>
       <p><sub>الحالة: توثيق وتصميم وتصوّرات. وحدات التحليل والقياس والتجربة الحية ما زالت ضمن مراحل التطوير.</sub></p>
       <p><sub>Python · OpenCV · Flutter · Computer Vision</sub></p>
-      <a href="https://github.com/Afnnabdo101/opti-vision-ai">استكشف المشروع ↗</a>
+      <p align="center">
+        <a href="https://github.com/Afnnabdo101/opti-vision-ai"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=388BFD" alt="Open OPTI VISION AI repository"></a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <a href="https://afnnabdo101.github.io/AFNOVA/">
@@ -58,8 +60,10 @@ I'm currently focusing on programming, computer vision, and mobile application d
       <p>واجهة عربية تحاكي اختيار الملف، وتحديد الوجهة، والقبول، ومتابعة التقدم أو إيقافه واستكماله، بتجربة متجاوبة مع مختلف الشاشات.</p>
       <p><sub>الحالة: نموذج واجهة ومحاكاة تفاعلية؛ نقل الملفات الحقيقي والاتصال بين الأجهزة لم يُنفّذا بعد.</sub></p>
       <p><sub>HTML · CSS · JavaScript · Flutter (مخطط)</sub></p>
-      <a href="https://afnnabdo101.github.io/AFNOVA/">جرّب النموذج ↗</a> ·
-      <a href="https://github.com/Afnnabdo101/AFNOVA">المستودع ↗</a>
+      <p align="center">
+        <a href="https://afnnabdo101.github.io/AFNOVA/"><img src="https://img.shields.io/badge/TRY_LIVE_DEMO-OPEN-0D1117?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0D1117&color=BC8CFF" alt="Try AFNOVA live demo"></a>
+        <a href="https://github.com/Afnnabdo101/AFNOVA"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=388BFD" alt="Open AFNOVA repository"></a>
+      </p>
     </td>
   </tr>
 
@@ -73,7 +77,9 @@ I'm currently focusing on programming, computer vision, and mobile application d
       <p>يتيح استكشاف نموذج توضيحي للجسم، والتفاعل مع الأعضاء، وتجربة تعليمية حول التفاعلات الدوائية باستخدام واجهة عربية ومشهد ثلاثي الأبعاد مبني بتقنيات React وThree.js.</p>
       <p><sub>الحالة: نموذج أولي تعليمي. المجسم توضيحي وليس نموذجًا تشريحيًا طبيًا دقيقًا، ولا يقدم تشخيصًا أو نصيحة طبية.</sub></p>
       <p><sub>React · Three.js · React Three Fiber · JavaScript</sub></p>
-      <a href="https://github.com/Afnnabdo101/bioscope-3d">مستودع المشروع (خاص) ↗</a>
+      <p align="center">
+        <a href="https://github.com/Afnnabdo101/bioscope-3d"><img src="https://img.shields.io/badge/PRIVATE_REPOSITORY-OPEN_ON_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=3FB950" alt="Open private BioScope 3D repository"></a>
+      </p>
     </td>
   </tr>
 </table>
