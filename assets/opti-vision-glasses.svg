@@ -9,14 +9,16 @@
  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#76dfff" stroke-opacity=".09"/></pattern>
 </defs>
 <rect width="900" height="460" rx="28" fill="url(#bg)"/><rect width="900" height="460" rx="28" fill="url(#grid)"/>
-<g fill="none" stroke="#4feaff" stroke-opacity=".25"><circle cx="450" cy="210" r="172"/><circle cx="450" cy="210" r="198" stroke-dasharray="4 12"/><path d="M48 210H852M450 28V432"/></g>
+<g fill="none" stroke="#4feaff" stroke-opacity=".25"><circle cx="450" cy="210" r="172"><animate attributeName="r" values="164;184;164" dur="4s" repeatCount="indefinite"/></circle><circle cx="450" cy="210" r="198" stroke-dasharray="4 12"><animateTransform attributeName="transform" type="rotate" from="0 450 210" to="360 450 210" dur="32s" repeatCount="indefinite"/></circle><path d="M48 210H852M450 28V432"/></g>
+<path d="M115 95H785" stroke="#70f5ff" stroke-width="3" opacity="0"><animate attributeName="opacity" values="0;.7;0" dur="3.2s" repeatCount="indefinite"/><animate attributeName="d" values="M115 95H785;M115 300H785;M115 95H785" dur="3.2s" repeatCount="indefinite"/></path>
 <g filter="url(#glow)" stroke="url(#frame)" stroke-width="12" stroke-linejoin="round" fill="url(#lens)">
  <path d="M139 151Q145 125 179 122L344 122Q374 124 380 155L365 267Q359 302 325 305H190Q153 300 148 267Z"/>
  <path d="M520 155Q526 124 556 122L721 122Q755 125 761 151L752 267Q747 300 710 305H575Q541 302 535 267Z"/>
  <path d="M380 171Q450 128 520 171" fill="none" stroke-linecap="round"/>
  <path d="M139 159L91 143M761 159L809 143" fill="none" stroke-linecap="round"/>
 </g>
-<g fill="none" stroke="#a9f8ff" stroke-width="3" opacity=".8"><path d="M172 178Q260 145 347 178M553 178Q640 145 728 178"/><path d="M212 334Q450 382 688 334" stroke-dasharray="5 10"/></g>
+<g fill="none" stroke="#a9f8ff" stroke-width="3" opacity=".8"><path d="M172 178Q260 145 347 178M553 178Q640 145 728 178"/><path d="M212 334Q450 382 688 334" stroke-dasharray="5 10"><animate attributeName="stroke-dashoffset" values="0;60" dur="3s" repeatCount="indefinite"/></path></g>
+<path d="M170 220H350M550 220H730" stroke="#8ef8ff" stroke-width="5" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;.8;0" dur="2.6s" repeatCount="indefinite"/></path>
 <g fill="#72f4ff"><circle cx="450" cy="171" r="6"/><circle cx="96" cy="143" r="5"/><circle cx="804" cy="143" r="5"/></g>
 <text x="450" y="390" fill="#eafaff" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="5">OPTI VISION AI</text>
 <text x="450" y="423" fill="#9bb9d7" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" letter-spacing="3">SMART OPTICS • COMPUTER VISION</text>

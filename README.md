@@ -30,48 +30,9 @@
 
 ## مجالات عملي
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="48" alt="OpenCV">
-      <br><strong>الرؤية الحاسوبية</strong>
-      <br><sub>معالجة الصور وتحليلها</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python">
-      <br><strong>Python</strong>
-      <br><sub>البرمجة وبناء التطبيقات</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="48" alt="Artificial Intelligence">
-      <br><strong>الذكاء الاصطناعي</strong>
-      <br><sub>استكشاف النماذج الذكية</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" alt="C sharp">
-      <br><strong>C#</strong>
-      <br><sub>البرمجة كائنية التوجه</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48" alt=".NET">
-      <br><strong>.NET</strong>
-      <br><sub>تطوير تطبيقات البرمجيات</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" alt="Flutter">
-      <br><strong>Flutter</strong>
-      <br><sub>تطبيقات الهاتف</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" alt="UI UX Design">
-      <br><strong>UI/UX</strong>
-      <br><sub>تصميم الواجهات وتجربة المستخدم</sub>
-    </td>
-    <td align="center" width="25%"></td>
-  </tr>
-</table>
+<img src="assets/skills-neon-grid.svg" alt="مجالات وتقنيات العمل ببطاقات منفصلة وإطارات نيون متحركة" width="100%">
+
+<sub>مجالات وتقنيات أعمل بها أو أستكشفها ضمن مشاريعي؛ والبطاقات لا تمثل تقييمًا لمستوى الاحتراف.</sub>
 
 ## المشاريع المميزة
 
