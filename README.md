@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/afnan-hero-banner.svg" alt="أفنان عبده — مطور مهتم بـ Python والرؤية الحاسوبية وFlutter" width="880">
+<img src="assets/afnan-hero-banner.svg" alt="أفنان عبده — طالبة تقنية معلومات مهتمة بـ Python والرؤية الحاسوبية وFlutter" width="880">
 
 <a href="https://github.com/Afnnabdo101"><img src="https://img.shields.io/badge/GitHub-Afnnabdo101-0D1117?style=for-the-badge&logo=github&logoColor=58E6F2" alt="GitHub"></a>
 <a href="https://github.com/Afnnabdo101?tab=followers"><img src="https://img.shields.io/github/followers/Afnnabdo101?style=for-the-badge&logo=github&label=Followers&color=8B5CF6&labelColor=0D1117" alt="GitHub followers"></a>
@@ -8,9 +8,9 @@
 
 # ✨ مرحبًا، أنا أفنان عبده
 
-**طالب تقنية معلومات ومطور مهتم بالذكاء الاصطناعي، والرؤية الحاسوبية، وتطوير التطبيقات.**
+**أنا طالبة تقنية معلومات، مهتمة بالذكاء الاصطناعي والرؤية الحاسوبية وتطوير التطبيقات.**
 
-أحب تحويل الأفكار إلى تجارب رقمية واضحة، وأعمل على تطوير مهاراتي في Python وC# وFlutter، مع اهتمام خاص بتصميم الواجهات وتجربة المستخدم.
+أحب تحويل الأفكار إلى تجارب رقمية واضحة، وأطوّر مهاراتي في Python وC# وFlutter، مع اهتمام خاص بتصميم الواجهات وتجربة المستخدم.
 
 [عنّي](#عنّي) · [مجالات عملي](#مجالات-عملي) · [المشاريع المميزة](#المشاريع-المميزة) · [الأدوات](#الأدوات-والتقنيات) · [مختبر الألعاب](#مختبر-المساهمات-والألعاب)
 
