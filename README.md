@@ -8,11 +8,15 @@
 
 # ✨ مرحبًا، أنا أفنان عبده
 
-**طالب تقنية معلومات ومطور مهتم بالذكاء الاصطناعي، والرؤية الحاسوبية، وتطوير التطبيقات.**
+**أنا طالبة تقنية معلومات، مهتمة بالذكاء الاصطناعي والرؤية الحاسوبية وتطوير التطبيقات.**
 
-أحب تحويل الأفكار إلى تجارب رقمية واضحة، وأعمل على تطوير مهاراتي في Python وC# وFlutter، مع اهتمام خاص بتصميم الواجهات وتجربة المستخدم.
+أحب تحويل الأفكار إلى تجارب رقمية واضحة، وأطوّر مهاراتي في Python وC# وFlutter، مع اهتمام خاص بتصميم الواجهات وتجربة المستخدم.
 
-[عنّي](#عنّي) · [مجالات عملي](#مجالات-عملي) · [المشاريع المميزة](#المشاريع-المميزة) · [الأدوات](#الأدوات-والتقنيات) · [مختبر الألعاب](#مختبر-المساهمات-والألعاب)
+<a href="#عنّي"><img src="https://img.shields.io/badge/✦_عنّي-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="عنّي"></a>
+<a href="#مجالات-عملي"><img src="https://img.shields.io/badge/⌘_مجالات_عملي-0D1117?style=for-the-badge&labelColor=0D1117&color=8B5CF6" alt="مجالات عملي"></a>
+<a href="#المشاريع-المميزة"><img src="https://img.shields.io/badge/🚀_المشاريع_المميزة-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="المشاريع المميزة"></a>
+<a href="#الأدوات-والتقنيات"><img src="https://img.shields.io/badge/⚙_الأدوات-0D1117?style=for-the-badge&labelColor=0D1117&color=8B5CF6" alt="الأدوات"></a>
+<a href="#مختبر-المساهمات-والألعاب"><img src="https://img.shields.io/badge/🎮_مختبر_الألعاب-0D1117?style=for-the-badge&labelColor=0D1117&color=58E6F2" alt="مختبر الألعاب"></a>
 
 </div>
 
@@ -36,18 +40,36 @@
     <td align="center" width="25%">
       <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python">
       <br><strong>Python</strong>
-      <br><sub>البرمجة والذكاء الاصطناعي</sub>
+      <br><sub>البرمجة وبناء التطبيقات</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" width="64" alt="C sharp and .NET">
-      <br><strong>C# و .NET</strong>
-      <br><sub>تطوير البرمجيات</sub>
+      <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="48" alt="Artificial Intelligence">
+      <br><strong>الذكاء الاصطناعي</strong>
+      <br><sub>استكشاف النماذج الذكية</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://skillicons.dev/icons?i=flutter,figma&theme=dark" width="64" alt="Flutter and Figma">
-      <br><strong>Flutter و UI/UX</strong>
-      <br><sub>تطبيقات الهاتف وتصميم التجربة</sub>
+      <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" alt="C sharp">
+      <br><strong>C#</strong>
+      <br><sub>البرمجة كائنية التوجه</sub>
     </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="48" alt=".NET">
+      <br><strong>.NET</strong>
+      <br><sub>تطوير تطبيقات البرمجيات</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" alt="Flutter">
+      <br><strong>Flutter</strong>
+      <br><sub>تطبيقات الهاتف</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" alt="UI UX Design">
+      <br><strong>UI/UX</strong>
+      <br><sub>تصميم الواجهات وتجربة المستخدم</sub>
+    </td>
+    <td align="center" width="25%"></td>
   </tr>
 </table>
 
@@ -77,6 +99,20 @@
       <p><sub>HTML · CSS · JavaScript · Flutter (مخطط)</sub></p>
       <a href="https://afnnabdo101.github.io/AFNOVA/">جرّب النموذج ↗</a> ·
       <a href="https://github.com/Afnnabdo101/AFNOVA">المستودع ↗</a>
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Afnnabdo101/bioscope-3d">
+        <img src="assets/bioscope-3d.svg" alt="BioScope 3D — interactive biology learning lab" width="100%">
+      </a>
+      <h3>🧬 BioScope 3D</h3>
+      <p><strong>مختبر تعليمي تفاعلي للأحياء يستكشف المفاهيم عبر مجسم ثلاثي الأبعاد.</strong></p>
+      <p>يتيح استكشاف نموذج توضيحي للجسم، والتفاعل مع الأعضاء، وتجربة تعليمية حول التفاعلات الدوائية باستخدام واجهة عربية ومشهد ثلاثي الأبعاد مبني بتقنيات React وThree.js.</p>
+      <p><sub>الحالة: نموذج أولي تعليمي. المجسم توضيحي وليس نموذجًا تشريحيًا طبيًا دقيقًا، ولا يقدم تشخيصًا أو نصيحة طبية.</sub></p>
+      <p><sub>React · Three.js · React Three Fiber · JavaScript</sub></p>
+      <a href="https://github.com/Afnnabdo101/bioscope-3d">مستودع المشروع (خاص) ↗</a>
     </td>
   </tr>
 </table>
