@@ -32,22 +32,22 @@ I'm currently focusing on programming, computer vision, and mobile application d
 
 <table>
   <tr>
-    <td align="center" width="20%"><h3>👁️ Computer Vision</h3><sub>OpenCV · Image Analysis</sub></td>
-    <td align="center" width="20%"><h3>🐍 Python</h3><sub>Programming · Automation</sub></td>
-    <td align="center" width="20%"><h3>🤖 Artificial Intelligence</h3><sub>AI · Machine Learning</sub></td>
-    <td align="center" width="20%"><h3>♯ C#</h3><sub>Object-Oriented Programming</sub></td>
-    <td align="center" width="20%"><h3>🔷 .NET</h3><sub>Application Development</sub></td>
+    <td align="center" width="20%" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=opencv" height="38" alt="OpenCV"><br><strong>Computer Vision</strong><br><sub>Image Analysis · OpenCV</sub></td>
+    <td align="center" width="20%" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=python" height="38" alt="Python"><br><strong>Python</strong><br><sub>Programming · Automation</sub></td>
+    <td align="center" width="20%" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=tensorflow" height="38" alt="AI"><br><strong>Artificial Intelligence</strong><br><sub>AI · Machine Learning</sub></td>
+    <td align="center" width="20%" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=cs" height="38" alt="C sharp"><br><strong>C#</strong><br><sub>Object-Oriented Programming</sub></td>
+    <td align="center" width="20%" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=dotnet" height="38" alt=".NET"><br><strong>.NET</strong><br><sub>Application Development</sub></td>
   </tr>
   <tr>
-    <td align="center"><h3>📱 Flutter & Dart</h3><sub>Mobile App Development</sub></td>
-    <td align="center"><h3>🎨 UI/UX Design</h3><sub>Figma · User Experience</sub></td>
-    <td align="center"><h3>🌐 Web Development</h3><sub>HTML · CSS · JavaScript</sub></td>
-    <td align="center"><h3>🧊 React & Three.js</h3><sub>3D Web Experiences</sub></td>
-    <td align="center"><h3>🔧 Git & GitHub</h3><sub>Version Control · Projects</sub></td>
+    <td align="center" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=flutter,dart" height="38" alt="Flutter and Dart"><br><strong>Flutter & Dart</strong><br><sub>Mobile App Development</sub></td>
+    <td align="center" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=figma" height="38" alt="Figma"><br><strong>UI/UX Design</strong><br><sub>Interface · User Experience</sub></td>
+    <td align="center" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=html,css,js" height="38" alt="HTML CSS JavaScript"><br><strong>Web Development</strong><br><sub>HTML · CSS · JavaScript</sub></td>
+    <td align="center" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=react,threejs" height="38" alt="React and Three.js"><br><strong>React & Three.js</strong><br><sub>3D Web Experiences</sub></td>
+    <td align="center" bgcolor="#101b2c"><img src="https://skillicons.dev/icons?i=git,github" height="38" alt="Git and GitHub"><br><strong>Git & GitHub</strong><br><sub>Version Control · Projects</sub></td>
   </tr>
 </table>
 
-<sub>These are areas and technologies I work with or explore in my projects. They are not intended to represent a professional skill-level assessment.</sub>
+<sub>Each technology icon is an individual SVG icon, not one combined skills image. These are areas and technologies I work with or explore.</sub>
 
 ## المشاريع المميزة
 
