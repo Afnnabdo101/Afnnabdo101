@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contribution Gamified Arcade — Afnan Abdo (Afnnabdo101)</title>
+  <style>
+    /* ==========================================================================
+       Theme Variables (Dark-mode #0D1117 + Glowing Cyan / Purple / Orange / Green)
+       ========================================================================== */
+    :root {
+      color-scheme: dark;
+      --bg: #0D1117;
+      --panel: #161B22;
+      --panel-alt: #0B1018;
+      --border: #30363D;
+      --text: #F0F6FC;
+      --muted: #8B949E;
+      --cyan: #58E6F2;
+      --blue: #388BFD;
+      --purple: #BC8CFF;
+      --orange: #F78166;
+      --gold: #D29922;
+      --green: #3FB950;
+      --pink: #FF4ECD;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(56, 139, 253, 0.14), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(188, 140, 255, 0.14), transparent 40%),
+        radial-gradient(circle at 50% 90%, rgba(63, 185, 80, 0.12), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 24px 14px 40px;
+    }
+
+    .arcade-shell {
+      width: min(980px, 100%);
+      display: grid;
+      gap: 16px;
+    }
+
+    /* Header Bar */
+    .topbar {
+      background: var(--panel);
+      border: 1px solid rgba(188, 140, 255, 0.35);
+      border-radius: 18px;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(20px, 3vw, 26px);
+      background: linear-gradient(90deg, var(--cyan), var(--purple), var(--orange), var(--green));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .pill-link {
+      text-decoration: none;
+      color: var(--text);
+      background: #1F2633;
+      border: 1px solid rgba(88, 230, 242, 0.4);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pill-link:hover {
+      transform: translateY(-1px);
+      border-color: var(--cyan);
+    }
+
+    /* HUD Stats & XP Bar */
+    .hud {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 12px;
+      align-items: center;
+    }
+
+    .stat-box {
+      background: var(--panel-alt);
+      border: 1px solid #21262D;
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-family: Consolas, monospace;
+    }
+
+    .stat-value {
+      margin-top: 4px;
+      font-size: 20px;
+      font-weight: 800;
+      font-family: Consolas, monospace;
+    }
+
+    .xp-wrap {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 640px) {
+      .xp-wrap { grid-column: span 1; }
+    }
+
+    .xp-track {
+      margin-top: 8px;
+      height: 12px;
+      border-radius: 999px;
+      background: #0D1117;
+      border: 1px solid rgba(56, 139, 253, 0.4);
+      overflow: hidden;
+    }
+
+    .xp-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--blue), var(--purple), var(--orange), var(--green));
+      transition: width 0.25s ease;
+    }
+
+    /* Contribution Matrix Panel */
+    .matrix-panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 18px;
+    }
+
+    .matrix-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-family: Consolas, monospace;
+    }
+
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(24, minmax(10px, 1fr));
+      gap: 4px;
+    }
+
+    .cell {
+      aspect-ratio: 1;
+      border-radius: 3px;
+      background: #0D1117;
+      border: 1px solid #21262D;
+      transition: transform 0.2s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .cell.lit {
+      transform: scale(1.06);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Game Canvas Stage */
+    .stage-panel {
+      background: var(--panel);
+      border: 1px solid rgba(63, 185, 80, 0.45);
+      border-radius: 18px;
+      padding: 14px;
+      position: relative;
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55);
+    }
+
+    canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #09101D 0%, #111A2E 100%);
+      border: 1px solid #263248;
+    }
+
+    /* Controls Bar */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      font: inherit;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--text);
+      background: #1F2633;
+      border: 1px solid rgba(188, 140, 255, 0.45);
+      border-radius: 10px;
+      padding: 9px 15px;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+      user-select: none;
+    }
+
+    button:hover {
+      background: #283142;
+      border-color: var(--cyan);
+      transform: translateY(-1px);
+    }
+
+    button:active {
+      transform: translateY(1px);
+    }
+
+    button.primary {
+      background: linear-gradient(135deg, #2563EB, #7C3AED);
+      border-color: var(--purple);
+    }
+
+    button.jump-btn {
+      background: linear-gradient(135deg, #16A34A, #22C55E);
+      border-color: var(--green);
+      color: #052E16;
+    }
+
+    .hint {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Achievements Row */
+    .achievements {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .ach-title {
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+
+    .ach-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: #0D1117;
+      border: 1px solid #30363D;
+      color: #6E7681;
+      transition: all 0.25s ease;
+    }
+
+    .ach-pill.unlocked {
+      color: #F0F6FC;
+      border-color: var(--gold);
+      background: rgba(210, 153, 34, 0.16);
+      box-shadow: 0 0 14px rgba(210, 153, 34, 0.25);
+    }
+  </style>
+</head>
+<body>
+  <main class="arcade-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <h1>Contribution Gamified Arcade &amp; Activity Lab</h1>
+        <p dir="rtl">اجمع رموز اللغات (Python, C#, Flutter, CV) فوق المنصات الخضراء لإضاءة مصفوفة المساهمات! ✨</p>
+      </div>
+      <nav class="nav-links">
+        <a class="pill-link" href="https://github.com/Afnnabdo101/Afnnabdo101">⬅ Back to Profile</a>
+        <a class="pill-link" href="https://github.com/Afnnabdo101?tab=repositories">Repositories</a>
+      </nav>
+    </header>
+
+    <!-- Live HUD -->
+    <section class="hud" aria-label="Player HUD">
+      <div class="stat-box">
+        <div class="stat-label">SCORE</div>
+        <div class="stat-value" id="scoreVal" style="color: var(--cyan);">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">HIGH SCORE</div>
+        <div class="stat-value" id="highVal" style="color: var(--purple);">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">LIVES</div>
+        <div class="stat-value" id="livesVal" style="color: var(--orange);">♥♥♥</div>
+      </div>
+      <div class="stat-box xp-wrap">
+        <div class="stat-label" id="levelLabel">LEVEL 1 • XP 0 / 100</div>
+        <div class="xp-track"><div class="xp-fill" id="xpFill"></div></div>
+      </div>
+    </section>
+
+    <!-- Colorful Gamified Contribution Matrix -->
+    <section class="matrix-panel" aria-label="Gamified Contribution Matrix">
+      <div class="matrix-head">
+        <span>🌈 GAMIFIED CONTRIBUTION MATRIX (LIGHT UP TILES BY COLLECTING CODE GEMS)</span>
+        <span id="tilesCount">0 / 120 LIT</span>
+      </div>
+      <div class="matrix-grid" id="matrixGrid"></div>
+    </section>
+
+    <!-- Playable Canvas Game -->
+    <section class="stage-panel">
+      <canvas id="gameCanvas" width="920" height="380" aria-label="Contribution Arcade Platformer Game"></canvas>
+
+      <div class="controls-bar">
+        <div class="btn-group">
+          <button type="button" id="leftBtn">◀ Left</button>
+          <button type="button" id="jumpBtn" class="jump-btn">▲ Jump</button>
+          <button type="button" id="rightBtn">Right ▶</button>
+        </div>
+        <div class="hint">Keys: <b>← / →</b> or <b>A / D</b> to move • <b>Space / ↑</b> to jump • Stomp red bugs from above!</div>
+        <div class="btn-group">
+          <button type="button" id="pauseBtn">⏸ Pause</button>
+          <button type="button" id="restartBtn" class="primary">↻ Restart</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievement Pills -->
+    <section class="achievements" aria-label="Unlocked Achievements">
+      <span class="ach-title">ACHIEVEMENTS:</span>
+      <span class="ach-pill" id="ach-bug">🪲 Bug Squasher (50 pts)</span>
+      <span class="ach-pill" id="ach-git">🌿 Git Master (15 tiles)</span>
+      <span class="ach-pill" id="ach-oss">🚀 Open-Source Hero (Lvl 3)</span>
+      <span class="ach-pill" id="ach-gamer">🎮 Code Gamer (150 pts)</span>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      // =========================================================================
+      // 1. Setup Canvas, HUD Elements & Contribution Matrix
+      // =========================================================================
+      const canvas = document.getElementById('gameCanvas');
+      const ctx = canvas.getContext('2d');
+
+      const scoreEl = document.getElementById('scoreVal');
+      const highEl = document.getElementById('highVal');
+      const livesEl = document.getElementById('livesVal');
+      const levelLabel = document.getElementById('levelLabel');
+      const xpFill = document.getElementById('xpFill');
+      const tilesCountEl = document.getElementById('tilesCount');
+      const matrixGrid = document.getElementById('matrixGrid');
+      const pauseBtn = document.getElementById('pauseBtn');
+
+      const MATRIX_COLORS = ['#3FB950', '#58E6F2', '#BC8CFF', '#F78166', '#D29922', '#FF4ECD'];
+      const TOTAL_CELLS = 120;
+      const cells = [];
+
+      for (let i = 0; i < TOTAL_CELLS; i++) {
+        const div = document.createElement('div');
+        div.className = 'cell';
+        matrixGrid.appendChild(div);
+        cells.push(div);
+      }
+
+      // High score persistence
+      const STORAGE_KEY = 'afnan_arcade_highscore_v1';
+      let highScore = Number(localStorage.getItem(STORAGE_KEY) || 0);
+      highEl.textContent = String(highScore);
+
+      // =========================================================================
+      // 2. Game State & World Configuration
+      // =========================================================================
+      const GRAVITY = 1480;
+      const MOVE_SPEED = 320;
+      const JUMP_VELOCITY = -570;
+
+      const PLATFORMS = [
+        { x: 0,   y: 344, w: 920, h: 36 }, // Main green ground
+        { x: 95,  y: 266, w: 165, h: 16 },
+        { x: 340, y: 215, w: 185, h: 16 },
+        { x: 610, y: 256, w: 175, h: 16 },
+        { x: 750, y: 168, w: 135, h: 16 },
+        { x: 185, y: 150, w: 130, h: 16 }
+      ];
+
+      const GEM_TYPES = [
+        { tag: 'PY', color: '#FACC15', pts: 10 },
+        { tag: 'C#', color: '#BC8CFF', pts: 15 },
+        { tag: 'FL', color: '#58E6F2', pts: 15 },
+        { tag: 'CV', color: '#3FB950', pts: 20 }
+      ];
+
+      let state = {};
+      const keys = { left: false, right: false, jump: false };
+
+      function resetMatrix() {
+        cells.forEach((cell) => {
+          cell.classList.remove('lit');
+          cell.style.backgroundColor = '#0D1117';
+          cell.style.boxShadow = 'none';
+        });
+        tilesCountEl.textContent = `0 / ${TOTAL_CELLS} LIT`;
+      }
+
+      function lightRandomTile() {
+        const unlit = cells.filter((c) => !c.classList.contains('lit'));
+        const target = unlit.length > 0
+          ? unlit[Math.floor(Math.random() * unlit.length)]
+          : cells[Math.floor(Math.random() * cells.length)];
+        const color = MATRIX_COLORS[Math.floor(Math.random() * MATRIX_COLORS.length)];
+        target.classList.add('lit');
+        target.style.backgroundColor = color;
+        target.style.boxShadow = `0 0 8px ${color}88`;
+        const litCount = cells.filter((c) => c.classList.contains('lit')).length;
+        tilesCountEl.textContent = `${litCount} / ${TOTAL_CELLS} LIT`;
+        return litCount;
+      }
+
+      function spawnGem() {
+        const plat = PLATFORMS[Math.floor(Math.random() * PLATFORMS.length)];
+        const gem = GEM_TYPES[Math.floor(Math.random() * GEM_TYPES.length)];
+        const margin = 24;
+        const x = plat.x + margin + Math.random() * Math.max(20, plat.w - margin * 2);
+        const y = plat.y - 26;
+        return { x, y, r: 14, baseY: y, bob: Math.random() * Math.PI * 2, ...gem };
+      }
+
+      function spawnBug(level) {
+        const speedBase = 115 + level * 18;
+        const fromLeft = Math.random() < 0.5;
+        return {
+          x: fromLeft ? 20 : canvas.width - 48,
+          y: 316,
+          w: 28,
+          h: 28,
+          vx: fromLeft ? speedBase : -speedBase
+        };
+      }
+
+      function resetGame() {
+        resetMatrix();
+        document.querySelectorAll('.ach-pill').forEach((el) => el.classList.remove('unlocked'));
+
+        state = {
+          score: 0,
+          xp: 0,
+          level: 1,
+          lives: 3,
+          paused: false,
+          gameOver: false,
+          invuln: 0,
+          player: { x: 80, y: 290, w: 28, h: 36, vx: 0, vy: 0, onGround: false, facing: 1 },
+          gems: [spawnGem(), spawnGem(), spawnGem(), spawnGem()],
+          bugs: [spawnBug(1)],
+          popups: [],
+          particles: []
+        };
+        pauseBtn.textContent = '⏸ Pause';
+        updateHUD(0);
+      }
+
+      function updateHUD(litCount) {
+        scoreEl.textContent = String(state.score);
+        if (state.score > highScore) {
+          highScore = state.score;
+          localStorage.setItem(STORAGE_KEY, String(highScore));
+          highEl.textContent = String(highScore);
+        }
+        livesEl.textContent = state.lives > 0 ? '♥'.repeat(state.lives) : 'GAME OVER';
+        const xpNeeded = state.level * 100;
+        const pct = Math.min(100, Math.round((state.xp / xpNeeded) * 100));
+        levelLabel.textContent = `LEVEL ${state.level} • XP ${state.xp} / ${xpNeeded}`;
+        xpFill.style.width = `${pct}%`;
+
+        // Check unlockable achievements
+        if (state.score >= 50) document.getElementById('ach-bug').classList.add('unlocked');
+        if (litCount >= 15) document.getElementById('ach-git').classList.add('unlocked');
+        if (state.level >= 3) document.getElementById('ach-oss').classList.add('unlocked');
+        if (state.score >= 150) document.getElementById('ach-gamer').classList.add('unlocked');
+      }
+
+      function addBurst(x, y, color, count = 10) {
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + Math.random() * 0.4;
+          const speed = 70 + Math.random() * 140;
+          state.particles.push({
+            x, y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 40,
+            life: 0.55,
+            color
+          });
+        }
+      }
+
+      function awardPoints(pts, x, y, label, color) {
+        state.score += pts;
+        state.xp += pts;
+        const xpNeeded = state.level * 100;
+        if (state.xp >= xpNeeded) {
+          state.xp -= xpNeeded;
+          state.level += 1;
+          state.popups.push({ x: state.player.x, y: state.player.y - 24, text: `LEVEL ${state.level}!`, color: '#3FB950', life: 1.2 });
+          if (state.bugs.length < Math.min(4, 1 + Math.floor(state.level / 2))) {
+            state.bugs.push(spawnBug(state.level));
+          }
+        }
+        state.popups.push({ x, y, text: label, color, life: 0.9 });
+        const litCount = lightRandomTile();
+        updateHUD(litCount);
+      }
+
+      // =========================================================================
+      // 3. Physics & Collision Update
+      // =========================================================================
+      function update(dt) {
+        if (state.paused || state.gameOver) return;
+
+        const p = state.player;
+        if (state.invuln > 0) state.invuln -= dt;
+
+        // Horizontal movement
+        p.vx = 0;
+        if (keys.left) { p.vx = -MOVE_SPEED; p.facing = -1; }
+        if (keys.right) { p.vx = MOVE_SPEED; p.facing = 1; }
+
+        // Jump
+        if (keys.jump && p.onGround) {
+          p.vy = JUMP_VELOCITY;
+          p.onGround = false;
+          addBurst(p.x + p.w / 2, p.y + p.h, '#3FB950', 6);
+        }
+
+        // Apply gravity
+        p.vy += GRAVITY * dt;
+        p.x += p.vx * dt;
+        const prevBottom = p.y + p.h;
+        p.y += p.vy * dt;
+
+        // Wrap / clamp horizontal bounds
+        if (p.x < 0) p.x = 0;
+        if (p.x + p.w > canvas.width) p.x = canvas.width - p.w;
+
+        // Platform collisions (one-way landing on elevated platforms + solid ground)
+        p.onGround = false;
+        for (const plat of PLATFORMS) {
+          const withinX = p.x + p.w > plat.x + 4 && p.x < plat.x + plat.w - 4;
+          const landing = p.vy >= 0 && prevBottom <= plat.y + 8 && p.y + p.h >= plat.y;
+          if (withinX && landing) {
+            p.y = plat.y - p.h;
+            p.vy = 0;
+            p.onGround = true;
+            break;
+          }
+        }
+
+        // Collect Code Gems
+        for (let i = 0; i < state.gems.length; i++) {
+          const g = state.gems[i];
+          g.bob += dt * 4;
+          g.y = g.baseY + Math.sin(g.bob) * 5;
+
+          const cx = p.x + p.w / 2;
+          const cy = p.y + p.h / 2;
+          const dist = Math.hypot(cx - g.x, cy - g.y);
+          if (dist < g.r + 18) {
+            addBurst(g.x, g.y, g.color, 12);
+            awardPoints(g.pts, g.x, g.y - 10, `+${g.pts} ${g.tag}`, g.color);
+            state.gems[i] = spawnGem();
+          }
+        }
+
+        // Bugs AI & Stomp / Damage Check
+        for (let i = 0; i < state.bugs.length; i++) {
+          const b = state.bugs[i];
+          b.x += b.vx * dt;
+          if (b.x <= 8 || b.x + b.w >= canvas.width - 8) {
+            b.vx *= -1;
+          }
+
+          const overlap = p.x < b.x + b.w && p.x + p.w > b.x && p.y < b.y + b.h && p.y + p.h > b.y;
+          if (overlap) {
+            // Stomp from above
+            if (p.vy > 80 && prevBottom <= b.y + 14) {
+              p.vy = JUMP_VELOCITY * 0.72;
+              addBurst(b.x + b.w / 2, b.y + b.h / 2, '#F78166', 14);
+              awardPoints(25, b.x, b.y - 12, '+25 BUG FIXED!', '#3FB950');
+              state.bugs[i] = spawnBug(state.level);
+            } else if (state.invuln <= 0) {
+              state.lives -= 1;
+              state.invuln = 1.4;
+              addBurst(p.x + p.w / 2, p.y + p.h / 2, '#EF4444', 12);
+              if (state.lives <= 0) {
+                state.gameOver = true;
+              }
+              updateHUD(cells.filter((c) => c.classList.contains('lit')).length);
+            }
+          }
+        }
+
+        // Particles & Floating Popups
+        state.particles = state.particles.filter((pt) => {
+          pt.x += pt.vx * dt;
+          pt.y += pt.vy * dt;
+          pt.vy += 400 * dt;
+          pt.life -= dt;
+          return pt.life > 0;
+        });
+
+        state.popups = state.popups.filter((pop) => {
+          pop.y -= 36 * dt;
+          pop.life -= dt;
+          return pop.life > 0;
+        });
+      }
+
+      // =========================================================================
+      // 4. Render Scene
+      // =========================================================================
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Subtle Cyber Stars & Grid Lines
+        ctx.strokeStyle = 'rgba(56, 139, 253, 0.08)';
+        ctx.lineWidth = 1;
+        for (let gx = 0; gx < canvas.width; gx += 46) {
+          ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, canvas.height); ctx.stroke();
+        }
+        for (let gy = 0; gy < canvas.height; gy += 46) {
+          ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(canvas.width, gy); ctx.stroke();
+        }
+
+        // Draw Green Arcade Platforms
+        for (const plat of PLATFORMS) {
+          ctx.fillStyle = '#14532D';
+          ctx.fillRect(plat.x, plat.y, plat.w, plat.h);
+          ctx.fillStyle = '#3FB950';
+          ctx.fillRect(plat.x, plat.y, plat.w, 6);
+          ctx.fillStyle = '#4ADE80';
+          ctx.fillRect(plat.x + 2, plat.y, plat.w - 4, 2);
+        }
+
+        // Draw Collectible Code Gems
+        for (const g of state.gems) {
+          ctx.save();
+          ctx.shadowColor = g.color;
+          ctx.shadowBlur = 12;
+          ctx.fillStyle = '#161B22';
+          ctx.strokeStyle = g.color;
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.roundRect(g.x - 16, g.y - 13, 32, 26, 6);
+          ctx.fill();
+          ctx.stroke();
+          ctx.shadowBlur = 0;
+          ctx.fillStyle = g.color;
+          ctx.font = 'bold 12px Consolas, monospace';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(g.tag, g.x, g.y + 1);
+          ctx.restore();
+        }
+
+        // Draw Red Glitch Bugs
+        for (const b of state.bugs) {
+          ctx.save();
+          ctx.fillStyle = '#F78166';
+          ctx.beginPath();
+          ctx.roundRect(b.x, b.y + 4, b.w, b.h - 4, 6);
+          ctx.fill();
+          // Bug eyes & antennae
+          ctx.fillStyle = '#0D1117';
+          ctx.fillRect(b.x + 6, b.y + 11, 5, 5);
+          ctx.fillRect(b.x + 17, b.y + 11, 5, 5);
+          ctx.strokeStyle = '#F78166';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(b.x + 8, b.y + 4); ctx.lineTo(b.x + 4, b.y - 2);
+          ctx.moveTo(b.x + 20, b.y + 4); ctx.lineTo(b.x + 24, b.y - 2);
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        // Draw Pixel Developer Hero
+        const p = state.player;
+        const blink = state.invuln > 0 && Math.floor(state.invuln * 12) % 2 === 0;
+        if (!blink) {
+          ctx.save();
+          // Head
+          ctx.fillStyle = '#58E6F2';
+          ctx.fillRect(p.x + 4, p.y, 20, 14);
+          // Visor
+          ctx.fillStyle = '#0D1117';
+          ctx.fillRect(p.x + 7, p.y + 4, 14, 5);
+          ctx.fillStyle = '#3FB950';
+          const eyeOffset = p.facing > 0 ? 15 : 9;
+          ctx.fillRect(p.x + eyeOffset, p.y + 5, 4, 3);
+          // Hoodie
+          ctx.fillStyle = '#BC8CFF';
+          ctx.fillRect(p.x + 2, p.y + 14, 24, 15);
+          ctx.fillStyle = '#F78166';
+          ctx.fillRect(p.x + 9, p.y + 18, 10, 6);
+          // Boots
+          ctx.fillStyle = '#FACC15';
+          ctx.fillRect(p.x + 4, p.y + 29, 8, 7);
+          ctx.fillRect(p.x + 16, p.y + 29, 8, 7);
+          ctx.restore();
+        }
+
+        // Particles
+        for (const pt of state.particles) {
+          ctx.globalAlpha = Math.max(0, pt.life * 1.6);
+          ctx.fillStyle = pt.color;
+          ctx.fillRect(pt.x - 2, pt.y - 2, 5, 5);
+        }
+        ctx.globalAlpha = 1;
+
+        // Floating Score Popups
+        for (const pop of state.popups) {
+          ctx.save();
+          ctx.globalAlpha = Math.min(1, pop.life * 1.4);
+          ctx.fillStyle = pop.color;
+          ctx.font = 'bold 14px Consolas, monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText(pop.text, pop.x, pop.y);
+          ctx.restore();
+        }
+
+        // Pause / Game Over Overlay
+        if (state.paused || state.gameOver) {
+          ctx.fillStyle = 'rgba(13, 17, 23, 0.78)';
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.fillStyle = '#F0F6FC';
+          ctx.textAlign = 'center';
+          ctx.font = 'bold 30px system-ui, sans-serif';
+          ctx.fillText(state.gameOver ? 'GAME OVER — PRESS RESTART!' : 'PAUSED', canvas.width / 2, canvas.height / 2 - 10);
+          ctx.fillStyle = '#58E6F2';
+          ctx.font = '16px Consolas, monospace';
+          ctx.fillText(`FINAL SCORE: ${state.score}  |  LEVEL: ${state.level}`, canvas.width / 2, canvas.height / 2 + 24);
+        }
+      }
+
+      // =========================================================================
+      // 5. Input Handling & Main Loop
+      // =========================================================================
+      window.addEventListener('keydown', (e) => {
+        if (['ArrowLeft', 'KeyA'].includes(e.code)) keys.left = true;
+        if (['ArrowRight', 'KeyD'].includes(e.code)) keys.right = true;
+        if (['ArrowUp', 'Space', 'KeyW'].includes(e.code)) {
+          keys.jump = true;
+          e.preventDefault();
+        }
+        if (e.code === 'KeyP') togglePause();
+        if (e.code === 'KeyR') resetGame();
+      });
+
+      window.addEventListener('keyup', (e) => {
+        if (['ArrowLeft', 'KeyA'].includes(e.code)) keys.left = false;
+        if (['ArrowRight', 'KeyD'].includes(e.code)) keys.right = false;
+        if (['ArrowUp', 'Space', 'KeyW'].includes(e.code)) keys.jump = false;
+      });
+
+      function bindHold(id, keyName) {
+        const btn = document.getElementById(id);
+        const setTrue = (e) => { e.preventDefault(); keys[keyName] = true; };
+        const setFalse = () => { keys[keyName] = false; };
+        btn.addEventListener('pointerdown', setTrue);
+        btn.addEventListener('pointerup', setFalse);
+        btn.addEventListener('pointerleave', setFalse);
+        btn.addEventListener('pointercancel', setFalse);
+      }
+
+      bindHold('leftBtn', 'left');
+      bindHold('rightBtn', 'right');
+      bindHold('jumpBtn', 'jump');
+
+      function togglePause() {
+        if (state.gameOver) return;
+        state.paused = !state.paused;
+        pauseBtn.textContent = state.paused ? '▶ Resume' : '⏸ Pause';
+      }
+
+      pauseBtn.addEventListener('click', togglePause);
+      document.getElementById('restartBtn').addEventListener('click', resetGame);
+
+      let lastTs = performance.now();
+      function loop(now) {
+        const dt = Math.min(0.05, (now - lastTs) / 1000);
+        lastTs = now;
+        update(dt);
+        draw();
+        requestAnimationFrame(loop);
+      }
+
+      resetGame();
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>
