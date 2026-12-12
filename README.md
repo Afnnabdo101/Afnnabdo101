@@ -22,7 +22,7 @@ I enjoy turning ideas into clear digital experiences. I'm continuously developin
 
 ---
 
-## About Me
+## 🌱 About Me
 
 I learn and grow by building projects and gaining hands-on experience. I care about making ideas easy to understand, interfaces intuitive to use, and code organized and maintainable.
 
@@ -126,7 +126,7 @@ I'm currently focusing on programming, computer vision, and mobile application d
 
 <div align="center">
 
-### Thanks for visiting 💜
+### Thanks for visiting
 
 **Always learning, building ideas one step at a time.**
 
