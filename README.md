@@ -105,11 +105,11 @@
 
 **مساحة تفاعلية بطابع Arcade تجمع البرمجة والتجربة والألعاب المصغّرة.**
 
-<a href="https://htmlpreview.github.io/?https://github.com/Afnnabdo101/Afnnabdo101/blob/main/games/contribution-arcade.html">
+<a href="https://afnnabdo101.github.io/Afnnabdo101/games/contribution-arcade.html">
   <img src="assets/contribution-arcade-lab.svg" alt="Contribution Arcade — interactive games lab" width="100%">
 </a>
 
-<a href="https://htmlpreview.github.io/?https://github.com/Afnnabdo101/Afnnabdo101/blob/main/games/contribution-arcade.html"><img src="https://img.shields.io/badge/PLAY-ARCADE-BC8CFF?style=for-the-badge&logo=github&labelColor=0D1117" alt="Launch arcade"></a>
+<a href="https://afnnabdo101.github.io/Afnnabdo101/games/contribution-arcade.html"><img src="https://img.shields.io/badge/PLAY-ARCADE-BC8CFF?style=for-the-badge&logo=github&labelColor=0D1117" alt="Launch arcade"></a>
 <a href="games/contribution-arcade.html"><img src="https://img.shields.io/badge/VIEW-SOURCE-58E6F2?style=for-the-badge&labelColor=0D1117" alt="View arcade source"></a>
 
 <sub>الألعاب عناصر تفاعلية مستقلة، أما الإحصائيات والعدادات فتعرض بيانات GitHub أو الزيارات عند توفر الخدمة.</sub>
