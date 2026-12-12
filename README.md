@@ -30,9 +30,24 @@ I'm currently focusing on programming, computer vision, and mobile application d
 
 ## Areas of Interest
 
-<img src="assets/skills-neon-grid.svg" alt="Areas of interest and technologies displayed in separate cards with animated neon frames" width="100%">
+<table>
+  <tr>
+    <td align="center" width="20%"><h3>👁️ Computer Vision</h3><sub>OpenCV · Image Analysis</sub></td>
+    <td align="center" width="20%"><h3>🐍 Python</h3><sub>Programming · Automation</sub></td>
+    <td align="center" width="20%"><h3>🤖 Artificial Intelligence</h3><sub>AI · Machine Learning</sub></td>
+    <td align="center" width="20%"><h3>♯ C#</h3><sub>Object-Oriented Programming</sub></td>
+    <td align="center" width="20%"><h3>🔷 .NET</h3><sub>Application Development</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><h3>📱 Flutter & Dart</h3><sub>Mobile App Development</sub></td>
+    <td align="center"><h3>🎨 UI/UX Design</h3><sub>Figma · User Experience</sub></td>
+    <td align="center"><h3>🌐 Web Development</h3><sub>HTML · CSS · JavaScript</sub></td>
+    <td align="center"><h3>🧊 React & Three.js</h3><sub>3D Web Experiences</sub></td>
+    <td align="center"><h3>🔧 Git & GitHub</h3><sub>Version Control · Projects</sub></td>
+  </tr>
+</table>
 
-<sub>These are areas and technologies I work with or explore in my projects. The cards are not intended to represent a professional skill-level assessment.</sub>
+<sub>These are areas and technologies I work with or explore in my projects. They are not intended to represent a professional skill-level assessment.</sub>
 
 ## المشاريع المميزة
 
