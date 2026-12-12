@@ -1,1 +1,174 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="t d"><title id="t">مجالات وتقنيات أفنان</title><desc id="d">Ten individual skill cards with animated neon borders.</desc><defs></defs><g transform="translate(10 10)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">CV</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">الرؤية الحاسوبية</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">OpenCV · تحليل الصور</text></g><g transform="translate(208 10)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">Py</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Python</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">البرمجة وبناء التطبيقات</text></g><g transform="translate(406 10)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">AI</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">الذكاء الاصطناعي</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">استكشاف النماذج الذكية</text></g><g transform="translate(604 10)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">C#</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">C#</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">البرمجة كائنية التوجه</text></g><g transform="translate(802 10)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="12" font-weight="700">.NET</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">.NET</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">تطوير البرمجيات</text></g><g transform="translate(10 176)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">Fl</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Flutter و Dart</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">تطبيقات الهاتف</text></g><g transform="translate(208 176)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">UX</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">UI/UX</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">تصميم الواجهات والتجربة</text></g><g transform="translate(406 176)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">WEB</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">تطوير الويب</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">HTML · CSS · JavaScript</text></g><g transform="translate(604 176)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">3D</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">React و Three.js</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">واجهات وتجارب ثلاثية الأبعاد</text></g><g transform="translate(802 176)"><rect width="184" height="148" rx="16" fill="#101b2c" stroke="#2a3a50" stroke-width="2"/><rect width="184" height="148" rx="16" fill="none" stroke="#34445f" stroke-width="2"/><circle cx="92" cy="38" r="23" fill="#58e6f2" opacity=".13"><animate attributeName="r" values="19;25;19" dur="2.8s" repeatCount="indefinite"/></circle><text x="92" y="45" text-anchor="middle" fill="#7cecf5" font-family="Arial,sans-serif" font-size="18" font-weight="700">Git</text><text x="92" y="91" text-anchor="middle" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Git و GitHub</text><text x="92" y="116" text-anchor="middle" fill="#a8bad2" font-family="Arial,sans-serif" font-size="10">إدارة الإصدارات والمشاريع</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+  <title id="title">Areas of Interest — Afnan Abdo</title>
+  <desc id="desc">Ten skill cards with slowly animated blue, purple, orange and green neon borders matching the profile banner.</desc>
+  <defs>
+    <linearGradient id="energyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#388BFD"/>
+      <stop offset="35%" stop-color="#BC8CFF"/>
+      <stop offset="70%" stop-color="#F78166"/>
+      <stop offset="100%" stop-color="#3FB950"/>
+      <animate attributeName="x1" values="0%;35%;0%" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;65%;100%" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111C2D"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#388BFD" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="cardGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.35 0 0 0 0 0.45 0 0 0 0 1 0 0 0 .22 0" result="tint"/>
+      <feMerge><feMergeNode in="tint"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="340" rx="22" fill="#0D1117"/>
+  <rect width="1000" height="340" rx="22" fill="url(#grid)"/>
+  <circle cx="90" cy="35" r="80" fill="#388BFD" opacity=".055">
+    <animate attributeName="cx" values="70;180;70" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="910" cy="300" r="100" fill="#BC8CFF" opacity=".055">
+    <animate attributeName="cx" values="930;820;930" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(10 10)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">CV</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">الرؤية الحاسوبية</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">OpenCV · تحليل الصور</text>
+  </g>
+  <g transform="translate(208 10)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="8.23s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="3.3200000000000003s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="3.3200000000000003s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">Py</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">Python</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">البرمجة وبناء التطبيقات</text>
+  </g>
+  <g transform="translate(406 10)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="8.46s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="3.4400000000000004s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="3.4400000000000004s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">AI</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">الذكاء الاصطناعي</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">استكشاف النماذج الذكية</text>
+  </g>
+  <g transform="translate(604 10)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="8.69s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="3.56s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="3.56s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">C#</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">C#</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">البرمجة كائنية التوجه</text>
+  </g>
+  <g transform="translate(802 10)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="8.92s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="3.68s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="3.68s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="12" font-weight="700">.NET</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">.NET</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">تطوير البرمجيات</text>
+  </g>
+  <g transform="translate(10 176)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="9.15s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="3.8000000000000003s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="3.8000000000000003s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">Fl</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">Flutter و Dart</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">تطبيقات الهاتف</text>
+  </g>
+  <g transform="translate(208 176)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="9.38s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="3.92s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="3.92s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">UX</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">UI/UX</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">تصميم الواجهات والتجربة</text>
+  </g>
+  <g transform="translate(406 176)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="9.61s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="4.04s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="4.04s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">WEB</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">تطوير الويب</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">HTML · CSS · JavaScript</text>
+  </g>
+  <g transform="translate(604 176)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="9.84s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="4.16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="4.16s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">3D</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">React و Three.js</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">واجهات وتجارب ثلاثية الأبعاد</text>
+  </g>
+  <g transform="translate(802 176)" filter="url(#cardGlow)">
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="url(#cardBg)" stroke="url(#energyGrad)" stroke-width="2.2"/>
+    <rect x="1" y="1" width="182" height="146" rx="16" fill="none" stroke="url(#energyGrad)" stroke-width="2.4" stroke-dasharray="34 420" stroke-linecap="round" opacity=".95">
+      <animate attributeName="stroke-dashoffset" values="0;-454" dur="10.07s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="92" cy="39" r="25" fill="url(#energyGrad)" opacity=".14">
+      <animate attributeName="r" values="21;27;21" dur="4.28s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".10;.24;.10" dur="4.28s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="92" cy="39" r="19" fill="#111827" stroke="url(#energyGrad)" stroke-width="1.2" opacity=".9"/>
+    <text x="92" y="45" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="18" font-weight="700">Git</text>
+    <text x="92" y="92" text-anchor="middle" fill="#F0F6FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">Git و GitHub</text>
+    <text x="92" y="117" text-anchor="middle" fill="#A8B6C8" font-family="Arial,sans-serif" font-size="10">إدارة الإصدارات والمشاريع</text>
+  </g>
+</svg>
