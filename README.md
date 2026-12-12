@@ -57,7 +57,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Afnnabdo101/opti-vision-ai">
-        <img src="assets/opti-vision-preview.png" alt="OPTI VISION AI project preview" width="100%">
+        <img src="assets/opti-vision-glasses.svg" alt="OPTI VISION AI project preview" width="100%">
       </a>
       <h3>👓 OPTI VISION AI</h3>
       <p><strong>منصة تصورية للقياسات البصرية وتحليل وصفات النظر واستكشاف العدسات.</strong></p>
@@ -68,7 +68,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://afnnabdo101.github.io/AFNOVA/">
-        <img src="assets/afnova-preview.png" alt="AFNOVA project preview" width="100%">
+        <img src="assets/afnova-phone-transfer.svg" alt="AFNOVA project preview" width="100%">
       </a>
       <h3>🚀 AFNOVA</h3>
       <p><strong>نموذج تفاعلي يوضح رحلة نقل الملفات بين الأجهزة.</strong></p>
