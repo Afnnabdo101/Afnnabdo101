@@ -83,7 +83,7 @@ I'm currently focusing on programming, computer vision, and mobile application d
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Afnnabdo101/sports-activities-arabic">
-        <img src="assets/sports-activities.svg" alt="Sports and Activities — animated adventure discovery" width="100%">
+        <img src="assets/sports-activities.svg?v=2" alt="Sports and Activities — animated adventure discovery" width="100%">
       </a>
       <h3>🏃 تطبيق الأنشطة الرياضية والترفيهية</h3>
       <p><strong>تجربة عربية تفاعلية لاكتشاف الأنشطة الرياضية والترفيهية وتكوين المجموعات وحجز المغامرات.</strong></p>
