@@ -68,7 +68,7 @@ I'm currently focusing on programming, computer vision, and mobile application d
   </tr>
 
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Afnnabdo101/bioscope-3d">
         <img src="assets/bioscope-3d.svg" alt="BioScope 3D — interactive biology learning lab" width="100%">
       </a>
@@ -79,6 +79,19 @@ I'm currently focusing on programming, computer vision, and mobile application d
       <p><sub>React · Three.js · React Three Fiber · JavaScript</sub></p>
       <p align="center">
         <a href="https://github.com/Afnnabdo101/bioscope-3d"><img src="https://img.shields.io/badge/PRIVATE_REPOSITORY-OPEN_ON_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=3FB950" alt="Open private BioScope 3D repository"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Afnnabdo101/sports-activities-arabic">
+        <img src="assets/sports-activities.svg" alt="Sports and Activities — animated adventure discovery" width="100%">
+      </a>
+      <h3>🏃 تطبيق الأنشطة الرياضية والترفيهية</h3>
+      <p><strong>تجربة عربية تفاعلية لاكتشاف الأنشطة الرياضية والترفيهية وتكوين المجموعات وحجز المغامرات.</strong></p>
+      <p>يضم ستة أنشطة متنوعة مثل ركوب الخيل والدراجات والسباحة والتسلق والرماية والطيران الشراعي، مع واجهة عربية كاملة باتجاه RTL وتفاصيل الأنشطة والمجموعات والمفضلة والحجز.</p>
+      <p><sub>الحالة: نموذج أولي متقدم بواجهات وتفاعلات جاهزة للعرض؛ الربط الخلفي والدفع ما زالا قيد التطوير.</sub></p>
+      <p><sub>Flutter · Dart · Material 3 · Animated SVG</sub></p>
+      <p align="center">
+        <a href="https://github.com/Afnnabdo101/sports-activities-arabic"><img src="https://img.shields.io/badge/PRIVATE_REPOSITORY-OPEN_ON_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=3FB950" alt="Open private Sports Activities repository"></a>
       </p>
     </td>
   </tr>
