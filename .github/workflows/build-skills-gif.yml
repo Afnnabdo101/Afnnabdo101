@@ -1,0 +1,67 @@
+name: Build animated skills preview
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/skills-neon-grid.svg"
+      - ".github/workflows/build-skills-gif.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pillow cairosvg
+      - name: Render animated GIF
+        run: |
+          cat > /tmp/build.py <<'PY'
+          import io, math
+          import cairosvg
+          from PIL import Image, ImageDraw
+          svg = open("assets/skills-neon-grid.svg", "rb").read()
+          base = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg, output_width=1000, output_height=340))).convert("RGBA")
+          colors = ["#7182ff","#f28a78","#d94be8","#65d17b","#ffd84d","#ff9c45","#d65a9f","#54c9d8","#53a9ec","#f4c84a"]
+          cards = [(10,10),(208,10),(406,10),(604,10),(802,10),(10,176),(208,176),(406,176),(604,176),(802,176)]
+          frames=[]
+          for frame in range(24):
+              im=base.copy()
+              draw=ImageDraw.Draw(im)
+              for idx, ((x,y), color) in enumerate(zip(cards,colors)):
+                  # Draw a slow-moving segmented highlight along the outer rounded rectangle.
+                  w,h,r=184,148,16
+                  points=[]
+                  corners=[(x+w-r,y+r,-90,0),(x+w-r,y+h-r,0,90),(x+r,y+h-r,90,180),(x+r,y+r,180,270)]
+                  for cx,cy,a,b in corners:
+                      for step in range(13):
+                          ang=math.radians(a+(b-a)*step/12)
+                          points.append((cx+r*math.cos(ang),cy+r*math.sin(ang)))
+                  lengths=[0.0]
+                  for p,q in zip(points,points[1:]+points[:1]):
+                      lengths.append(lengths[-1]+math.hypot(q[0]-p[0],q[1]-p[1]))
+                  total=lengths[-1]
+                  offset=(frame*3.0+idx*19)%total
+                  # faint colored full outline + bright moving dash
+                  draw.rounded_rectangle((x,y,x+w,y+h),radius=r,outline=color,width=2)
+                  for j in range(44):
+                      d=(offset+j*2.7)%total
+                      k=next((n for n in range(len(lengths)-1) if lengths[n]<=d<=lengths[n+1]),len(lengths)-2)
+                      t=(d-lengths[k])/(lengths[k+1]-lengths[k] or 1)
+                      p,q=points[k],points[(k+1)%len(points)]
+                      px=p[0]+(q[0]-p[0])*t; py=p[1]+(q[1]-p[1])*t
+                      draw.ellipse((px-1.6,py-1.6,px+1.6,py+1.6),fill=color)
+              frames.append(im.convert("RGB"))
+          frames[0].save("assets/skills-neon-grid.gif",save_all=True,append_images=frames[1:],duration=140,loop=0,optimize=True)
+          PY
+          python /tmp/build.py
+      - name: Commit GIF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/skills-neon-grid.gif
+          git commit -m "Build animated skills GIF" || exit 0
+          git push
