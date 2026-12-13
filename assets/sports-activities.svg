@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
 <title id="title">Sports Activities — motion in action</title>
-<desc id="desc">An energetic sports scene with a running athlete, sweeping track lanes, a spinning bicycle and moving speed lines.</desc>
+<desc id="desc">An energetic sports scene with a running athlete, sweeping track lanes, an unoccupied bicycle with slowly rotating wheels and moving speed lines.</desc>
 <defs>
  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182d"/><stop offset=".58" stop-color="#172b3b"/><stop offset="1" stop-color="#0b3942"/></linearGradient>
  <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8ff69"/><stop offset="1" stop-color="#45e6c1"/></linearGradient>
@@ -14,30 +14,30 @@
  <path d="M-40 360Q220 225 470 320T940 270" stroke="#46e7c2" stroke-width="54" opacity=".08" filter="url(#soft)"/>
  <path d="M-40 360Q220 225 470 320T940 270" stroke="#46e7c2" stroke-width="3" opacity=".75"/>
  <path d="M-30 390Q220 255 470 350T940 300M-20 420Q220 285 470 380T940 330" stroke="#46e7c2" stroke-width="2" opacity=".3"/>
- <path d="M20 340L150 306M45 365L120 346M705 255L840 218M730 282L865 246" stroke="#d8ff69" stroke-width="5" opacity=".75" stroke-dasharray="14 12"><animate attributeName="stroke-dashoffset" values="0;-52" dur="1s" repeatCount="indefinite"/></path>
+ <path d="M20 340L150 306M45 365L120 346M705 255L840 218M730 282L865 246" stroke="#d8ff69" stroke-width="5" opacity=".75" stroke-dasharray="14 12"><animate attributeName="stroke-dashoffset" values="0;-52" dur="2s" repeatCount="indefinite"/></path>
 </g>
-<g stroke="#d8ff69" stroke-width="4" stroke-linecap="round" opacity=".8"><path d="M90 105h130M55 132h95M115 159h78M690 105h130M760 132h85M710 159h65"><animate attributeName="opacity" values=".15;.9;.15" dur="1.8s" repeatCount="indefinite"/></path></g>
+<g stroke="#d8ff69" stroke-width="4" stroke-linecap="round" opacity=".8"><path d="M90 105h130M55 132h95M115 159h78M690 105h130M760 132h85M710 159h65"><animate attributeName="opacity" values=".15;.9;.15" dur="3.6s" repeatCount="indefinite"/></path></g>
 <ellipse cx="430" cy="330" rx="112" ry="17" fill="#000" opacity=".35"/>
 <g stroke-linecap="round" stroke-linejoin="round">
  <circle cx="424" cy="105" r="27" fill="url(#coral)"/>
  <path d="M404 140Q437 126 461 153L478 215Q451 240 412 221L392 175Z" fill="url(#lime)"/>
- <path d="M402 155L358 190L327 169" fill="none" stroke="#ffb778" stroke-width="17"><animate attributeName="d" values="M402 155L358 190L327 169;M402 155L365 177L344 138;M402 155L358 190L327 169" dur=".72s" repeatCount="indefinite"/></path>
- <path d="M455 157L500 174L526 143" fill="none" stroke="#ffb778" stroke-width="17"><animate attributeName="d" values="M455 157L500 174L526 143;M455 157L490 194L523 205;M455 157L500 174L526 143" dur=".72s" repeatCount="indefinite"/></path>
- <path d="M423 218L390 267L340 283" fill="none" stroke="#d9e8ff" stroke-width="21"><animate attributeName="d" values="M423 218L390 267L340 283;M423 218L442 270L493 285;M423 218L390 267L340 283" dur=".72s" repeatCount="indefinite"/></path>
- <path d="M458 218L493 254L526 300" fill="none" stroke="#d9e8ff" stroke-width="21"><animate attributeName="d" values="M458 218L493 254L526 300;M458 218L427 263L392 304;M458 218L493 254L526 300" dur=".72s" repeatCount="indefinite"/></path>
+ <path d="M402 155L358 190L327 169" fill="none" stroke="#ffb778" stroke-width="17"><animate attributeName="d" values="M402 155L358 190L327 169;M402 155L365 177L344 138;M402 155L358 190L327 169" dur="1.4s" repeatCount="indefinite"/></path>
+ <path d="M455 157L500 174L526 143" fill="none" stroke="#ffb778" stroke-width="17"><animate attributeName="d" values="M455 157L500 174L526 143;M455 157L490 194L523 205;M455 157L500 174L526 143" dur="1.4s" repeatCount="indefinite"/></path>
+ <path d="M423 218L390 267L340 283" fill="none" stroke="#d9e8ff" stroke-width="21"><animate attributeName="d" values="M423 218L390 267L340 283;M423 218L442 270L493 285;M423 218L390 267L340 283" dur="1.4s" repeatCount="indefinite"/></path>
+ <path d="M458 218L493 254L526 300" fill="none" stroke="#d9e8ff" stroke-width="21"><animate attributeName="d" values="M458 218L493 254L526 300;M458 218L427 263L392 304;M458 218L493 254L526 300" dur="1.4s" repeatCount="indefinite"/></path>
  <path d="M326 283l-28 4M526 300l27 10" stroke="#d8ff69" stroke-width="12"/>
 </g>
 <g transform="translate(0 0)">
- <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="1.8s" repeatCount="indefinite"/>
+ <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.6s" repeatCount="indefinite"/>
  <ellipse cx="693" cy="305" rx="91" ry="12" fill="#000" opacity=".28" filter="url(#soft)"/>
  <g fill="none" stroke="#d8ff69" stroke-width="4">
   <circle cx="646" cy="255" r="36"/><circle cx="746" cy="255" r="36"/>
   <g stroke="#8beed4" stroke-width="2">
    <path d="M646 219V291M610 255H682M620 229L672 281M672 229L620 281">
-    <animateTransform attributeName="transform" type="rotate" from="0 646 255" to="360 646 255" dur="2.2s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 646 255" to="360 646 255" dur="4.4s" repeatCount="indefinite"/>
    </path>
    <path d="M746 219V291M710 255H782M720 229L772 281M772 229L720 281">
-    <animateTransform attributeName="transform" type="rotate" from="0 746 255" to="360 746 255" dur="2.2s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 746 255" to="360 746 255" dur="4.4s" repeatCount="indefinite"/>
    </path>
   </g>
  </g>
@@ -48,10 +48,10 @@
  </g>
  <circle cx="696" cy="255" r="8" fill="#d8ff69"/>
  <path d="M692 255L706 245" stroke="#d8ff69" stroke-width="4" stroke-linecap="round">
-  <animateTransform attributeName="transform" type="rotate" from="0 696 255" to="360 696 255" dur=".9s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="rotate" from="0 696 255" to="360 696 255" dur="3.6s" repeatCount="indefinite"/>
  </path>
  <path d="M628 205h-35M620 220h-22M765 195h40" stroke="#d8ff69" stroke-width="3" stroke-linecap="round" opacity=".8">
-  <animate attributeName="opacity" values=".2;1;.2" dur="1.3s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".2;1;.2" dur="2.6s" repeatCount="indefinite"/>
  </path>
  <text x="696" y="325" fill="#eafff8" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">CYCLING</text>
 </g>
