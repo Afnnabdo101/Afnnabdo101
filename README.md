@@ -30,7 +30,7 @@ I'm currently focusing on programming, computer vision, and mobile application d
 
 ## Areas of Interest
 
-<img src="assets/skills-neon-grid.svg?v=3" alt="Areas of interest and technologies displayed in separate cards with animated neon frames" width="100%">
+<img src="assets/skills-neon-grid.gif" alt="Areas of interest and technologies displayed in separate cards with slowly animated colored borders" width="100%">
 
 <sub>These are areas and technologies I work with or explore in my projects. The cards are not intended to represent a professional skill-level assessment.</sub>
 
