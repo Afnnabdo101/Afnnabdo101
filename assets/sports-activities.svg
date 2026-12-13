@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
 <title id="title">Sports Activities — motion in action</title>
-<desc id="desc">An energetic sports scene with a running athlete, sweeping track lanes, a bouncing ball and moving speed lines.</desc>
+<desc id="desc">An energetic sports scene with a running athlete, sweeping track lanes, a spinning bicycle and moving speed lines.</desc>
 <defs>
  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182d"/><stop offset=".58" stop-color="#172b3b"/><stop offset="1" stop-color="#0b3942"/></linearGradient>
  <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8ff69"/><stop offset="1" stop-color="#45e6c1"/></linearGradient>
@@ -27,11 +27,33 @@
  <path d="M458 218L493 254L526 300" fill="none" stroke="#d9e8ff" stroke-width="21"><animate attributeName="d" values="M458 218L493 254L526 300;M458 218L427 263L392 304;M458 218L493 254L526 300" dur=".72s" repeatCount="indefinite"/></path>
  <path d="M326 283l-28 4M526 300l27 10" stroke="#d8ff69" stroke-width="12"/>
 </g>
-<g>
- <circle cx="690" cy="238" r="49" fill="#ff875f" opacity=".16" filter="url(#soft)"/>
- <g><circle cx="690" cy="220" r="36" fill="url(#coral)" stroke="#ffe0a6" stroke-width="3"><animate attributeName="cy" values="205;250;205" dur="1.15s" repeatCount="indefinite"/></circle>
- <g fill="none" stroke="#783f48" stroke-width="3"><path d="M654 220Q690 198 726 220M690 184Q670 220 690 256M690 184Q710 220 690 256"><animateTransform attributeName="transform" type="translate" values="0 0;0 45;0 0" dur="1.15s" repeatCount="indefinite"/></path></g></g>
- <path d="M638 274q52 22 104 0" fill="none" stroke="#ffbd72" stroke-width="3" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-28" dur=".8s" repeatCount="indefinite"/></path>
+<g transform="translate(0 0)">
+ <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="1.8s" repeatCount="indefinite"/>
+ <ellipse cx="693" cy="305" rx="91" ry="12" fill="#000" opacity=".28" filter="url(#soft)"/>
+ <g fill="none" stroke="#d8ff69" stroke-width="4">
+  <circle cx="646" cy="255" r="36"/><circle cx="746" cy="255" r="36"/>
+  <g stroke="#8beed4" stroke-width="2">
+   <path d="M646 219V291M610 255H682M620 229L672 281M672 229L620 281">
+    <animateTransform attributeName="transform" type="rotate" from="0 646 255" to="360 646 255" dur="2.2s" repeatCount="indefinite"/>
+   </path>
+   <path d="M746 219V291M710 255H782M720 229L772 281M772 229L720 281">
+    <animateTransform attributeName="transform" type="rotate" from="0 746 255" to="360 746 255" dur="2.2s" repeatCount="indefinite"/>
+   </path>
+  </g>
+ </g>
+ <g fill="none" stroke="url(#coral)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M646 255L676 211L696 255L646 255L718 211L746 255L696 255L676 211"/>
+  <path d="M665 205H687M710 205L724 205L718 211"/>
+  <path d="M696 255L706 267"/>
+ </g>
+ <circle cx="696" cy="255" r="8" fill="#d8ff69"/>
+ <path d="M692 255L706 245" stroke="#d8ff69" stroke-width="4" stroke-linecap="round">
+  <animateTransform attributeName="transform" type="rotate" from="0 696 255" to="360 696 255" dur=".9s" repeatCount="indefinite"/>
+ </path>
+ <path d="M628 205h-35M620 220h-22M765 195h40" stroke="#d8ff69" stroke-width="3" stroke-linecap="round" opacity=".8">
+  <animate attributeName="opacity" values=".2;1;.2" dur="1.3s" repeatCount="indefinite"/>
+ </path>
+ <text x="696" y="325" fill="#eafff8" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">CYCLING</text>
 </g>
 <g text-anchor="middle" font-family="Arial,sans-serif"><text x="450" y="420" fill="#f3fff9" font-size="29" font-weight="800" letter-spacing="4">MOVE. PLAY. EXPLORE.</text><text x="450" y="442" fill="#9bbdbb" font-size="11" letter-spacing="3">SPORTS &amp; ACTIVITIES</text></g>
 </svg>
