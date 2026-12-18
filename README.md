@@ -118,25 +118,6 @@ I'm currently focusing on programming, computer vision, and mobile application d
 
 </div>
 
-## Traffic & Interactive Analytics
-
-<div align="center">
-
-<a href="https://afnnabdo101.github.io/Afnnabdo101/analytics.html">
-  <img src="https://img.shields.io/badge/OPEN-TRAFFIC_DASHBOARD-0D1117?style=for-the-badge&logo=github&logoColor=58E6F2&labelColor=0D1117&color=BC8CFF" alt="Open interactive traffic analytics dashboard">
-</a>
-<a href="https://github.com/Afnnabdo101/Afnnabdo101/graphs/traffic">
-  <img src="https://img.shields.io/badge/REPOSITORY-INSIGHTS-0D1117?style=for-the-badge&logo=github&logoColor=58E6F2&labelColor=0D1117&color=58E6F2" alt="Open GitHub repository traffic insights">
-</a>
-
-**Explore repository views, unique visitors, referrers, popular content, and clone activity** through GitHub's official Insights pages.
-
-<sub>GitHub traffic data is available for a limited recent period (typically 14 days) and requires repository access. It does not reveal the identities of visitors. The profile counter above measures image loads, not verified unique people.</sub>
-
-</div>
-
----
-
 ## Contribution and Arcade Lab
 
 <div align="center">
