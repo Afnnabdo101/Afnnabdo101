@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0D1117">
+<title>Afnan | Traffic & Insights</title>
+<style>
+:root{color-scheme:dark;--bg:#0D1117;--panel:#161B22;--line:#30363D;--cyan:#58E6F2;--purple:#BC8CFF;--text:#F0F6FC;--muted:#9DA7B3}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#17283a 0,transparent 42%),radial-gradient(ellipse at 88% 8%,#281b3b 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(980px,92%);margin:56px auto}.eyebrow{color:var(--cyan);letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:700}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;margin:.5rem 0;background:linear-gradient(90deg,var(--cyan),var(--purple));color:transparent;background-clip:text}
+.lead{color:var(--muted);max-width:680px}.panel{background:linear-gradient(145deg,#161B22ee,#10151dee);border:1px solid var(--line);border-radius:18px;padding:22px;margin:22px 0;box-shadow:0 12px 40px #0005}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.tile{display:block;color:inherit;text-decoration:none;background:#0D1117;border:1px solid var(--line);border-radius:14px;padding:18px;transition:transform .2s,border-color .2s,box-shadow .2s}.tile:hover,.tile:focus-visible{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 0 22px #58E6F222;outline:none}.tile b{display:block;color:var(--cyan);font-size:1.05rem}.tile small{display:block;color:var(--muted);margin-top:7px}.tag{display:inline-block;color:var(--purple);border:1px solid #BC8CFF66;border-radius:99px;padding:3px 10px;font-size:.78rem;margin:5px 5px 0 0}
+button{background:#161B22;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer;margin:4px}button[aria-pressed=true]{border-color:var(--cyan);color:var(--cyan)}.tab-panel{display:none;color:var(--muted);padding:10px 2px}.tab-panel.active{display:block}.note{border-left:3px solid var(--purple);padding:10px 14px;color:var(--muted)}footer{text-align:center;color:var(--muted);font-size:.85rem;margin:36px 0}a.inline{color:var(--cyan)}.counter{max-width:100%;height:auto}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">AFNAN ABDO · GITHUB ANALYTICS</div>
+<h1>Traffic & Insights</h1>
+<p class="lead">A small control center for exploring real GitHub repository traffic. Open a repository's Insights page to view the available views, unique visitors, referrers, popular content and clone activity.</p>
+<section class="panel">
+<h2>Profile visitor counter</h2>
+<p class="lead">This counter records image loads. It is not a list of people, and repeat loads may be counted.</p>
+<img class="counter" src="https://komarev.com/ghpvc/?username=Afnnabdo101&label=PROFILE%20VIEWS&color=58E6F2&style=for-the-badge" alt="Profile views counter">
+</section>
+<section class="panel">
+<h2>Repository traffic</h2>
+<p class="lead">Choose a project to open its official GitHub traffic analytics. You must be signed in with an account that has permission to view that repository's Insights.</p>
+<div class="grid">
+<a class="tile" href="https://github.com/Afnnabdo101/Afnnabdo101/graphs/traffic"><b>✦ Profile README</b><span class="tag">Views</span><span class="tag">Referrers</span><small>Traffic for this profile repository</small></a>
+<a class="tile" href="https://github.com/Afnnabdo101/AFNOVA/graphs/traffic"><b>🚀 AFNOVA</b><span class="tag">Views</span><span class="tag">Clones</span><small>Explore project traffic</small></a>
+<a class="tile" href="https://github.com/Afnnabdo101/opti-vision-ai/graphs/traffic"><b>👓 OPTI VISION AI</b><span class="tag">Views</span><span class="tag">Clones</span><small>Explore project traffic</small></a>
+<a class="tile" href="https://github.com/Afnnabdo101/bioscope-3d/graphs/traffic"><b>🧬 BioScope 3D</b><span class="tag">Views</span><span class="tag">Clones</span><small>Explore project traffic</small></a>
+<a class="tile" href="https://github.com/Afnnabdo101/sports-activities-arabic/graphs/traffic"><b>🏃 Sports Activities</b><span class="tag">Views</span><span class="tag">Clones</span><small>Explore project traffic</small></a>
+</div>
+</section>
+<section class="panel">
+<h2>How to read the data</h2>
+<div role="group" aria-label="Analytics guide">
+<button type="button" class="tab" data-tab="views" aria-pressed="true">Views</button>
+<button type="button" class="tab" data-tab="referrers" aria-pressed="false">Referrers</button>
+<button type="button" class="tab" data-tab="clones" aria-pressed="false">Clones</button>
+</div>
+<div id="views" class="tab-panel active"><b>Views & unique visitors</b><br>Views count repository page visits. Unique visitors estimate distinct visitors during GitHub's reporting window; this still does not identify their GitHub accounts.</div>
+<div id="referrers" class="tab-panel"><b>Referrers & popular content</b><br>Referrers show where traffic came from, while popular content highlights repository pages and files receiving views.</div>
+<div id="clones" class="tab-panel"><b>Clones</b><br>Clone activity counts repository cloning activity. It does not tell you who cloned the project.</div>
+<p class="note">GitHub's traffic insights are available for a limited recent window (typically the last 14 days). They do not reveal visitor names, email addresses or personal identities.</p>
+</section>
+<footer><a class="inline" href="https://github.com/Afnnabdo101">← Back to GitHub profile</a> · Built with the profile's cyan and violet palette.</footer>
+</main>
+<script>
+document.querySelectorAll('.tab').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('.tab').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+ document.querySelectorAll('.tab-panel').forEach(panel=>panel.classList.toggle('active',panel.id===button.dataset.tab));
+}));
+</script>
+</body></html>
