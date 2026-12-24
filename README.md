@@ -42,11 +42,10 @@ I'm currently focusing on programming, computer vision, and mobile application d
       <a href="https://github.com/Afnnabdo101/optical-ai">
         <img src="assets/opti-vision-glasses.svg" alt="OPTICAL AI project preview" width="100%">
       </a>
-      <h3>👓 OPTICAL AI — Optical Workflow & Decision Support</h3>
-      <p><strong>منصة دعم قرار متكاملة لسير العمل البصري، من وصفة النظر إلى اختيار العدسات والإطارات.</strong></p>
-      <p>تصوّر المنصة ست وحدات مترابطة: تحليل الوصفات (SPH وCYL وAXIS وPD)، تحليل الوجه وملاءمة الإطار، المحاكاة الهندسية لسماكة العدسة ووزنها، تقدير مخاطر التصنيع، فحص جودة العدسات، ومحرك توصية يوضح أسباب الخيارات والتنبيهات.</p>
-      <p><sub>الحالة الحالية: مرحلة التوثيق والمعمارية والأصول البصرية. تطبيق React، وخدمات Python، والنماذج المدربة، وتشغيل الكاميرا والحسابات البصرية الموثقة لم تُنفّذ أو تُعتمد بعد.</sub></p>
-      <p><sub>التقنيات المستهدفة: React · Vite · Tailwind CSS · Python · FastAPI · OpenCV · MediaPipe</sub></p>
+      <h3>👓 OPTICAL AI</h3>
+      <p><strong>منصة ذكية لدعم أخصائيي البصريات في تحليل الوصفات واختيار العدسات والإطارات.</strong></p>
+      <p>تشمل تحليل الوجه، والمحاكاة الهندسية، وفحص الجودة، والتوصيات الذكية.</p>
+      <p><sub>الحالة: قيد التطوير.</sub></p>
       <p align="center">
         <a href="https://github.com/Afnnabdo101/optical-ai"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=388BFD" alt="Open OPTICAL AI repository"></a>
       </p>
