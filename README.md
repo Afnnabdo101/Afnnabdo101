@@ -39,16 +39,16 @@ I'm currently focusing on programming, computer vision, and mobile application d
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Afnnabdo101/opti-vision-ai">
-        <img src="assets/opti-vision-glasses.svg" alt="OPTI VISION AI project preview" width="100%">
+      <a href="https://github.com/Afnnabdo101/optical-ai">
+        <img src="assets/opti-vision-glasses.svg" alt="OPTICAL AI project preview" width="100%">
       </a>
-      <h3>👓 OPTI VISION AI</h3>
-      <p><strong>منصة تصورية للقياسات البصرية وتحليل وصفات النظر واستكشاف العدسات.</strong></p>
-      <p>تجمع فكرة المشروع بين قياسات PD وSegment Height، وبيانات وصفة النظر، ومقارنة العدسات والإطارات، والتصور المستقبلي لتجربة النظارات افتراضيًا.</p>
-      <p><sub>الحالة: توثيق وتصميم وتصوّرات. وحدات التحليل والقياس والتجربة الحية ما زالت ضمن مراحل التطوير.</sub></p>
-      <p><sub>Python · OpenCV · Flutter · Computer Vision</sub></p>
+      <h3>👓 OPTICAL AI — Optical Workflow & Decision Support</h3>
+      <p><strong>منصة دعم قرار متكاملة لسير العمل البصري، من وصفة النظر إلى اختيار العدسات والإطارات.</strong></p>
+      <p>تصوّر المنصة ست وحدات مترابطة: تحليل الوصفات (SPH وCYL وAXIS وPD)، تحليل الوجه وملاءمة الإطار، المحاكاة الهندسية لسماكة العدسة ووزنها، تقدير مخاطر التصنيع، فحص جودة العدسات، ومحرك توصية يوضح أسباب الخيارات والتنبيهات.</p>
+      <p><sub>الحالة الحالية: مرحلة التوثيق والمعمارية والأصول البصرية. تطبيق React، وخدمات Python، والنماذج المدربة، وتشغيل الكاميرا والحسابات البصرية الموثقة لم تُنفّذ أو تُعتمد بعد.</sub></p>
+      <p><sub>التقنيات المستهدفة: React · Vite · Tailwind CSS · Python · FastAPI · OpenCV · MediaPipe</sub></p>
       <p align="center">
-        <a href="https://github.com/Afnnabdo101/opti-vision-ai"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=388BFD" alt="Open OPTI VISION AI repository"></a>
+        <a href="https://github.com/Afnnabdo101/optical-ai"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=388BFD" alt="Open OPTICAL AI repository"></a>
       </p>
     </td>
     <td width="50%" valign="top">
