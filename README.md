@@ -84,11 +84,11 @@ I'm currently focusing on programming, computer vision, and mobile application d
       <a href="https://github.com/Afnnabdo101/sports-activities-arabic">
         <img src="assets/sports-activities.svg?v=2" alt="Sports and Activities — animated adventure discovery" width="100%">
       </a>
-      <h3>🏃 تطبيق الأنشطة الرياضية والترفيهية</h3>
-      <p><strong>تجربة عربية تفاعلية لاكتشاف الأنشطة الرياضية والترفيهية وتكوين المجموعات وحجز المغامرات.</strong></p>
-      <p>يضم ستة أنشطة متنوعة مثل ركوب الخيل والدراجات والسباحة والتسلق والرماية والطيران الشراعي، مع واجهة عربية كاملة باتجاه RTL وتفاصيل الأنشطة والمجموعات والمفضلة والحجز.</p>
-      <p><sub>الحالة: نموذج أولي متقدم بواجهات وتفاعلات جاهزة للعرض؛ الربط الخلفي والدفع ما زالا قيد التطوير.</sub></p>
-      <p><sub>Flutter · Dart · Material 3 · Animated SVG</sub></p>
+      <h3>🏞️ اكتشف مغامرتك وشاركها</h3>
+      <p><strong>تطبيق ترفيهي عربي لاكتشاف الأنشطة والمغامرات والانضمام إلى مجموعات تشاركك الاهتمامات.</strong></p>
+      <p>يجمع ست تجارب: ركوب الدراجات والخيل، والتسلق، والطيران الشراعي، والرماية، والسباحة؛ مع تفاصيل الأنشطة والبحث والتصفية والمفضلة والحجز التجريبي.</p>
+      <p><sub>الحالة: نموذج أولي بواجهات وتفاعلات محلية؛ الحسابات وقاعدة البيانات والمزامنة والدفع الإلكتروني قيد التطوير.</sub></p>
+      <p><sub>Flutter · Dart · Material 3 · RTL</sub></p>
       <p align="center">
         <a href="https://github.com/Afnnabdo101/sports-activities-arabic"><img src="https://img.shields.io/badge/PRIVATE_REPOSITORY-OPEN_ON_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=3FB950" alt="Open private Sports Activities repository"></a>
       </p>
