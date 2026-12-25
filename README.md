@@ -72,8 +72,7 @@ I'm currently focusing on programming, computer vision, and mobile application d
       </a>
       <h3>🧬 BioScope 3D</h3>
       <p><strong>مختبر أحياء تفاعلي لاستكشاف أعضاء الجسم والمفاهيم الحيوية بتقنية ثلاثية الأبعاد.</strong></p>
-      <p>يتيح استكشاف نموذج توضيحي للجسم، والتفاعل مع الأعضاء، وتجربة تعليمية حول التفاعلات الدوائية باستخدام واجهة عربية ومشهد ثلاثي الأبعاد مبني بتقنيات React وThree.js.</p>
-      <p><sub>الحالة: نموذج أولي تعليمي. المجسم توضيحي وليس نموذجًا تشريحيًا طبيًا دقيقًا، ولا يقدم تشخيصًا أو نصيحة طبية.</sub></p>
+      <p><sub>الحالة: جاري التطوير.</sub></p>
       <p><sub>React · Three.js · React Three Fiber · JavaScript</sub></p>
       <p align="center">
         <a href="https://github.com/Afnnabdo101/bioscope-3d"><img src="https://img.shields.io/badge/PRIVATE_REPOSITORY-OPEN_ON_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=3FB950" alt="Open private BioScope 3D repository"></a>
