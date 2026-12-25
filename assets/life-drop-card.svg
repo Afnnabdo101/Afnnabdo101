@@ -9,8 +9,8 @@
  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9fb4ca" stroke-opacity=".07"/></pattern>
  </defs>
  <rect width="900" height="420" rx="28" fill="url(#bg)"/><rect width="900" height="420" rx="28" fill="url(#grid)"/>
- <circle cx="450" cy="205" r="190" fill="url(#halo)"><animate attributeName="r" values="170;205;170" dur="3.6s" repeatCount="indefinite"/></circle>
- <circle cx="450" cy="210" r="108" fill="#fb456b" opacity=".28" filter="url(#blur)"><animate attributeName="opacity" values=".16;.34;.16" dur="2.4s" repeatCount="indefinite"/></circle>
+ <circle cx="450" cy="205" r="190" fill="url(#halo)"><animate attributeName="r" values="170;205;170" dur="8s" repeatCount="indefinite"/></circle>
+ <circle cx="450" cy="210" r="108" fill="#fb456b" opacity=".28" filter="url(#blur)"><animate attributeName="opacity" values=".16;.34;.16" dur="6s" repeatCount="indefinite"/></circle>
  <!-- network routes -->
  <g fill="none" stroke="#fb7185" stroke-width="2" stroke-opacity=".22">
   <path id="p1" d="M145 108H280L340 172"/><path id="p2" d="M755 108H620L560 172"/>
@@ -18,39 +18,39 @@
   <path d="M450 52V105M450 305V365"/>
  </g>
  <g fill="none" stroke="#ff9bad" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 15">
-  <path d="M145 108H280L340 172"><animate attributeName="stroke-dashoffset" from="0" to="-88" dur="2.4s" repeatCount="indefinite"/></path>
-  <path d="M755 108H620L560 172"><animate attributeName="stroke-dashoffset" from="0" to="88" dur="2.8s" repeatCount="indefinite"/></path>
-  <path d="M145 308H280L340 250"><animate attributeName="stroke-dashoffset" from="0" to="-88" dur="2.1s" repeatCount="indefinite"/></path>
-  <path d="M755 308H620L560 250"><animate attributeName="stroke-dashoffset" from="0" to="88" dur="2.6s" repeatCount="indefinite"/></path>
+  <path d="M145 108H280L340 172"><animate attributeName="stroke-dashoffset" from="0" to="-88" dur="6s" repeatCount="indefinite"/></path>
+  <path d="M755 108H620L560 172"><animate attributeName="stroke-dashoffset" from="0" to="88" dur="7s" repeatCount="indefinite"/></path>
+  <path d="M145 308H280L340 250"><animate attributeName="stroke-dashoffset" from="0" to="-88" dur="5.5s" repeatCount="indefinite"/></path>
+  <path d="M755 308H620L560 250"><animate attributeName="stroke-dashoffset" from="0" to="88" dur="6.5s" repeatCount="indefinite"/></path>
  </g>
  <!-- travelling data pulses -->
  <g fill="#ffd0d8" filter="url(#shine)">
-  <circle r="5"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
-  <circle r="5"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+  <circle r="5"><animateMotion dur="7.5s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="5"><animateMotion dur="8.5s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
   <circle r="5"><animateMotion dur="2.7s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
-  <circle r="5"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+  <circle r="5"><animateMotion dur="8s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
  </g>
  <g fill="#fb7185">
-  <circle cx="145" cy="108" r="5"><animate attributeName="r" values="4;8;4" dur="1.8s" repeatCount="indefinite"/></circle>
-  <circle cx="755" cy="108" r="5"><animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/></circle>
-  <circle cx="145" cy="308" r="5"><animate attributeName="r" values="4;8;4" dur="1.7s" repeatCount="indefinite"/></circle>
-  <circle cx="755" cy="308" r="5"><animate attributeName="r" values="4;8;4" dur="2.1s" repeatCount="indefinite"/></circle>
+  <circle cx="145" cy="108" r="5"><animate attributeName="r" values="4;8;4" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="755" cy="108" r="5"><animate attributeName="r" values="4;8;4" dur="5.5s" repeatCount="indefinite"/></circle>
+  <circle cx="145" cy="308" r="5"><animate attributeName="r" values="4;8;4" dur="5.2s" repeatCount="indefinite"/></circle>
+  <circle cx="755" cy="308" r="5"><animate attributeName="r" values="4;8;4" dur="5.5s" repeatCount="indefinite"/></circle>
  </g>
  <!-- central drop -->
  <g>
   <path d="M450 98C421 148 359 204 359 251a91 91 0 0 0 182 0c0-47-62-103-91-153Z" fill="url(#red)" stroke="#ffc0ca" stroke-opacity=".85" stroke-width="3" filter="url(#shine)">
-   <animate attributeName="d" dur="3.2s" repeatCount="indefinite" values="M450 98C421 148 359 204 359 251a91 91 0 0 0 182 0c0-47-62-103-91-153Z;M450 88C420 143 350 201 350 253a100 100 0 0 0 200 0c0-52-70-110-100-165Z;M450 98C421 148 359 204 359 251a91 91 0 0 0 182 0c0-47-62-103-91-153Z"/>
-   <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.2s" repeatCount="indefinite"/>
+   <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M450 98C421 148 359 204 359 251a91 91 0 0 0 182 0c0-47-62-103-91-153Z;M450 88C420 143 350 201 350 253a100 100 0 0 0 200 0c0-52-70-110-100-165Z;M450 98C421 148 359 204 359 251a91 91 0 0 0 182 0c0-47-62-103-91-153Z"/>
+   <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="8s" repeatCount="indefinite"/>
   </path>
   <path d="M405 244c8-19 20-31 34-39" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="9" stroke-linecap="round"/>
   <path d="M405 279c12 25 36 39 61 34" fill="none" stroke="#7f102d" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
  </g>
  <!-- orbiting bubbles -->
  <g fill="#ffc2ce">
-  <circle cx="450" cy="75" r="4"><animate attributeName="cy" values="75;65;75" dur="2s" repeatCount="indefinite"/></circle>
-  <circle cx="330" cy="205" r="3"><animate attributeName="cx" values="330;318;330" dur="2.4s" repeatCount="indefinite"/></circle>
-  <circle cx="570" cy="235" r="4"><animate attributeName="cx" values="570;584;570" dur="2.2s" repeatCount="indefinite"/></circle>
-  <circle cx="480" cy="325" r="3"><animate attributeName="cy" values="325;337;325" dur="1.9s" repeatCount="indefinite"/></circle>
+  <circle cx="450" cy="75" r="4"><animate attributeName="cy" values="75;65;75" dur="5.5s" repeatCount="indefinite"/></circle>
+  <circle cx="330" cy="205" r="3"><animate attributeName="cx" values="330;318;330" dur="6s" repeatCount="indefinite"/></circle>
+  <circle cx="570" cy="235" r="4"><animate attributeName="cx" values="570;584;570" dur="2.5.5s" repeatCount="indefinite"/></circle>
+  <circle cx="480" cy="325" r="3"><animate attributeName="cy" values="325;337;325" dur="5.5s" repeatCount="indefinite"/></circle>
  </g>
 
  <g font-family="Arial,sans-serif" fill="#e8eef7">
