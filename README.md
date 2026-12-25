@@ -71,7 +71,7 @@ I'm currently focusing on programming, computer vision, and mobile application d
         <img src="assets/bioscope-3d.svg" alt="BioScope 3D — interactive biology learning lab" width="100%">
       </a>
       <h3>🧬 BioScope 3D</h3>
-      <p><strong>مختبر تعليمي تفاعلي للأحياء يستكشف المفاهيم عبر مجسم ثلاثي الأبعاد.</strong></p>
+      <p><strong>مختبر أحياء تفاعلي لاستكشاف أعضاء الجسم والمفاهيم الحيوية بتقنية ثلاثية الأبعاد.</strong></p>
       <p>يتيح استكشاف نموذج توضيحي للجسم، والتفاعل مع الأعضاء، وتجربة تعليمية حول التفاعلات الدوائية باستخدام واجهة عربية ومشهد ثلاثي الأبعاد مبني بتقنيات React وThree.js.</p>
       <p><sub>الحالة: نموذج أولي تعليمي. المجسم توضيحي وليس نموذجًا تشريحيًا طبيًا دقيقًا، ولا يقدم تشخيصًا أو نصيحة طبية.</sub></p>
       <p><sub>React · Three.js · React Three Fiber · JavaScript</sub></p>
