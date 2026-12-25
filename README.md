@@ -55,9 +55,8 @@ I'm currently focusing on programming, computer vision, and mobile application d
         <img src="assets/afnova-phone-transfer.svg" alt="AFNOVA project preview" width="100%">
       </a>
       <h3>🚀 AFNOVA</h3>
-      <p><strong>نموذج تفاعلي يوضح رحلة نقل الملفات بين الأجهزة.</strong></p>
-      <p>واجهة عربية تحاكي اختيار الملف، وتحديد الوجهة، والقبول، ومتابعة التقدم أو إيقافه واستكماله، بتجربة متجاوبة مع مختلف الشاشات.</p>
-      <p><sub>الحالة: نموذج واجهة ومحاكاة تفاعلية؛ نقل الملفات الحقيقي والاتصال بين الأجهزة لم يُنفّذا بعد.</sub></p>
+      <p><strong>تطبيق لإرسال واستقبال الملفات عن بُعد بسهولة وأمان.</strong></p>
+      <p><sub>الحالة: جاري التطوير.</sub></p>
       <p><sub>HTML · CSS · JavaScript · Flutter (مخطط)</sub></p>
       <p align="center">
         <a href="https://afnnabdo101.github.io/AFNOVA/"><img src="https://img.shields.io/badge/TRY_LIVE_DEMO-OPEN-0D1117?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0D1117&color=BC8CFF" alt="Try AFNOVA live demo"></a>
@@ -85,9 +84,8 @@ I'm currently focusing on programming, computer vision, and mobile application d
         <img src="assets/sports-activities.svg?v=2" alt="Sports and Activities — animated adventure discovery" width="100%">
       </a>
       <h3>🏞️ اكتشف مغامرتك وشاركها</h3>
-      <p><strong>تطبيق ترفيهي عربي لاكتشاف الأنشطة والمغامرات والانضمام إلى مجموعات تشاركك الاهتمامات.</strong></p>
-      <p>يجمع ست تجارب: ركوب الدراجات والخيل، والتسلق، والطيران الشراعي، والرماية، والسباحة؛ مع تفاصيل الأنشطة والبحث والتصفية والمفضلة والحجز التجريبي.</p>
-      <p><sub>الحالة: نموذج أولي بواجهات وتفاعلات محلية؛ الحسابات وقاعدة البيانات والمزامنة والدفع الإلكتروني قيد التطوير.</sub></p>
+      <p><strong>تطبيق ترفيهي لاكتشاف الأنشطة والمغامرات ومشاركتها مع الآخرين.</strong></p>
+      <p><sub>الحالة: جاري التطوير.</sub></p>
       <p><sub>Flutter · Dart · Material 3 · RTL</sub></p>
       <p align="center">
         <a href="https://github.com/Afnnabdo101/sports-activities-arabic"><img src="https://img.shields.io/badge/PRIVATE_REPOSITORY-OPEN_ON_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=3FB950" alt="Open private Sports Activities repository"></a>
