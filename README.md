@@ -68,11 +68,10 @@ I'm currently focusing on programming, computer vision, and mobile application d
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Afnnabdo101/Blood-Management-System">
-        <img src="https://raw.githubusercontent.com/Afnnabdo101/Blood-Management-System/main/assets/blood-system-banner.svg" alt="قطرة الحياة — Blood Management and Exchange System" width="100%">
+        <img src="assets/life-drop-card.svg" alt="قطرة الحياة — Blood Management and Exchange System" width="100%">
       </a>
       <h3>🩸 قطرة الحياة | Life Drop</h3>
-      <p><strong>نظام لإدارة مخزون وحدات الدم وتنسيق طلبات التبادل بين المستشفيات وبنوك الدم والمتبرعين.</strong></p>
-      <p>يسعى إلى تنظيم البحث عن وحدات الدم ومتابعة المخزون والطلبات ضمن منصة مترابطة.</p>
+      <p><strong>منصة لتنظيم مخزون الدم وطلبات التبادل بين المستشفيات وبنوك الدم.</strong></p>
       <p><sub>الحالة: قيد التطوير المستمر.</sub></p>
       <p><sub>C# · Windows Forms · SQL Server · ADO.NET · Three-Tier Architecture</sub></p>
       <p align="center">
