@@ -67,15 +67,16 @@ I'm currently focusing on programming, computer vision, and mobile application d
 
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Afnnabdo101/bioscope-3d">
-        <img src="assets/bioscope-3d.svg" alt="BioScope 3D — interactive biology learning lab" width="100%">
+      <a href="https://github.com/Afnnabdo101/Blood-Management-System">
+        <img src="https://raw.githubusercontent.com/Afnnabdo101/Blood-Management-System/main/assets/blood-system-banner.svg" alt="قطرة الحياة — Blood Management and Exchange System" width="100%">
       </a>
-      <h3>🧬 BioScope 3D</h3>
-      <p><strong>مختبر أحياء تفاعلي لاستكشاف أعضاء الجسم والمفاهيم الحيوية بتقنية ثلاثية الأبعاد.</strong></p>
-      <p><sub>الحالة: جاري التطوير.</sub></p>
-      <p><sub>React · Three.js · React Three Fiber · JavaScript</sub></p>
+      <h3>🩸 قطرة الحياة | Life Drop</h3>
+      <p><strong>نظام لإدارة مخزون وحدات الدم وتنسيق طلبات التبادل بين المستشفيات وبنوك الدم والمتبرعين.</strong></p>
+      <p>يسعى إلى تنظيم البحث عن وحدات الدم ومتابعة المخزون والطلبات ضمن منصة مترابطة.</p>
+      <p><sub>الحالة: قيد التطوير المستمر.</sub></p>
+      <p><sub>C# · Windows Forms · SQL Server · ADO.NET · Three-Tier Architecture</sub></p>
       <p align="center">
-        <a href="https://github.com/Afnnabdo101/bioscope-3d"><img src="https://img.shields.io/badge/PRIVATE_REPOSITORY-OPEN_ON_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=3FB950" alt="Open private BioScope 3D repository"></a>
+        <a href="https://github.com/Afnnabdo101/Blood-Management-System"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-OPEN_REPOSITORY-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=ff496b" alt="Explore قطرة الحياة project"></a>
       </p>
     </td>
     <td width="50%" valign="top">
