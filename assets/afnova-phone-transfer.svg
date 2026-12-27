@@ -23,8 +23,8 @@
 <g fill="none" stroke-linecap="round" filter="url(#glow)">
  <path d="M354 180H542" stroke="url(#flow)" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;-66" dur="1.4s" repeatCount="indefinite"/></path>
  <path d="M542 265H354" stroke="url(#flow)" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;66" dur="1.4s" repeatCount="indefinite"/></path>
- <path d="M523 163l22 17-22 17" stroke="#F4A261" stroke-width="5"/>
- <path d="M373 248l-22 17 22 17" stroke="#8bf5ff" stroke-width="5"/>
+ <path d="M520 162 L544 180 L520 198" stroke="#F4A261" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+ <path d="M376 247 L352 265 L376 283" stroke="#8bf5ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
 </g>
 <g fill="#eafaff" font-family="Arial,sans-serif" text-anchor="middle"><text x="245" y="330" font-size="17">MY PHONE</text><text x="655" y="330" font-size="17">YOUR DEVICE</text></g>
 <rect x="385" y="300" width="130" height="9" rx="5" fill="#283653"/><rect x="385" y="300" width="84" height="9" rx="5" fill="#72eaff"><animate attributeName="width" values="12;130;12" dur="3s" repeatCount="indefinite"/></rect>
