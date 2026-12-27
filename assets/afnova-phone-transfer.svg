@@ -10,7 +10,7 @@
 <rect width="900" height="460" rx="28" fill="url(#bg)"/><rect width="900" height="460" rx="28" fill="url(#grid)"/>
 <g fill="none" stroke="#38BDF8" stroke-opacity=".18"><circle cx="450" cy="208" r="170"/><circle cx="450" cy="208" r="205" stroke-dasharray="4 13"/></g>
 <g filter="url(#glow)">
- <rect x="150" y="80" width="190" height="290" rx="30" fill="#141D3D" stroke="#F4A261" stroke-width="8"/>
+ <rect x="150" y="80" width="190" height="290" rx="30" fill="#141D3D" stroke="url(#edge)" stroke-width="8"/>
  <rect x="560" y="80" width="190" height="290" rx="30" fill="#141D3D" stroke="url(#edge)" stroke-width="8"/>
  <rect x="214" y="100" width="62" height="7" rx="4" fill="#38BDF8" opacity=".8"/>
  <rect x="624" y="100" width="62" height="7" rx="4" fill="#F4A261" opacity=".8"/>
