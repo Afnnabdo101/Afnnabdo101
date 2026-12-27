@@ -4,6 +4,7 @@
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071725"/><stop offset=".55" stop-color="#10142b"/><stop offset="1" stop-color="#211333"/></linearGradient>
  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#53edff"/><stop offset="1" stop-color="#bd78ff"/></linearGradient>
+ <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#F4A261"/><stop offset=".5" stop-color="#bd78ff"/><stop offset="1" stop-color="#53edff"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#76dfff" stroke-opacity=".09"/></pattern>
 </defs>
@@ -20,9 +21,10 @@
  <path d="M631 180h48l-24-24zM655 180v56m-24 0h48l-24 24z" fill="none" stroke="#d19aff" stroke-width="6" stroke-linejoin="round"/>
 </g>
 <g fill="none" stroke-linecap="round" filter="url(#glow)">
- <path d="M354 180H542" stroke="#5cecff" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;-66" dur="1.4s" repeatCount="indefinite"/></path>
- <path d="M542 265H354" stroke="#c48aff" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;66" dur="1.4s" repeatCount="indefinite"/></path>
- <path d="M523 163l22 17-22 17M373 248l-22 17 22 17" stroke="#8bf5ff" stroke-width="5"/>
+ <path d="M354 180H542" stroke="url(#flow)" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;-66" dur="1.4s" repeatCount="indefinite"/></path>
+ <path d="M542 265H354" stroke="url(#flow)" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;66" dur="1.4s" repeatCount="indefinite"/></path>
+ <path d="M523 163l22 17-22 17" stroke="#F4A261" stroke-width="5"/>
+ <path d="M373 248l-22 17 22 17" stroke="#8bf5ff" stroke-width="5"/>
 </g>
 <g fill="#eafaff" font-family="Arial,sans-serif" text-anchor="middle"><text x="245" y="330" font-size="17">MY PHONE</text><text x="655" y="330" font-size="17">YOUR DEVICE</text></g>
 <rect x="385" y="300" width="130" height="9" rx="5" fill="#283653"/><rect x="385" y="300" width="84" height="9" rx="5" fill="#72eaff"><animate attributeName="width" values="12;130;12" dur="3s" repeatCount="indefinite"/></rect>
