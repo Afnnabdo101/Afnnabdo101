@@ -14,10 +14,10 @@
  <rect x="560" y="80" width="190" height="290" rx="30" fill="#0b1930" stroke="#F4A261" stroke-width="8"/>
  <rect x="214" y="100" width="62" height="7" rx="4" fill="#83eaff" opacity=".8"/>
  <rect x="624" y="100" width="62" height="7" rx="4" fill="#c59aff" opacity=".8"/>
- <rect x="179" y="140" width="132" height="145" rx="14" fill="#122d4a" stroke="#4feaff" stroke-opacity=".55" stroke-width="2"/>
- <path d="M221 180h48l-24-24zM245 180v56m-24 0h48l-24 24z" fill="none" stroke="#6beaff" stroke-width="6" stroke-linejoin="round"/>
- <rect x="589" y="140" width="132" height="145" rx="14" fill="#251a43" stroke="#c58aff" stroke-opacity=".6" stroke-width="2"/>
- <path d="M631 180h48l-24-24zM655 180v56m-24 0h48l-24 24z" fill="none" stroke="#d19aff" stroke-width="6" stroke-linejoin="round"/>
+ <rect x="179" y="140" width="132" height="145" rx="14" fill="#122d4a" stroke="#bd78ff" stroke-opacity=".75" stroke-width="2"/>
+ <path d="M221 180h48l-24-24zM245 180v56m-24 0h48l-24 24z" fill="none" stroke="#bd78ff" stroke-width="6" stroke-linejoin="round"/>
+ <rect x="589" y="140" width="132" height="145" rx="14" fill="#251a43" stroke="#F4A261" stroke-opacity=".85" stroke-width="2"/>
+ <path d="M631 180h48l-24-24zM655 180v56m-24 0h48l-24 24z" fill="none" stroke="#F4A261" stroke-width="6" stroke-linejoin="round"/>
 </g>
 <g fill="none" stroke-linecap="round" filter="url(#glow)">
  <path d="M354 180H542" stroke="#5cecff" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;-66" dur="1.4s" repeatCount="indefinite"/></path>
