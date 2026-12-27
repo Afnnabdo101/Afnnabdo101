@@ -11,7 +11,7 @@
 <g fill="none" stroke="#4feaff" stroke-opacity=".18"><circle cx="450" cy="208" r="170"/><circle cx="450" cy="208" r="205" stroke-dasharray="4 13"/></g>
 <g filter="url(#glow)">
  <rect x="150" y="80" width="190" height="290" rx="30" fill="#0b1930" stroke="url(#edge)" stroke-width="8"/>
- <rect x="560" y="80" width="190" height="290" rx="30" fill="#0b1930" stroke="url(#edge)" stroke-width="8"/>
+ <rect x="560" y="80" width="190" height="290" rx="30" fill="#0b1930" stroke="#F4A261" stroke-width="8"/>
  <rect x="214" y="100" width="62" height="7" rx="4" fill="#83eaff" opacity=".8"/>
  <rect x="624" y="100" width="62" height="7" rx="4" fill="#c59aff" opacity=".8"/>
  <rect x="179" y="140" width="132" height="145" rx="14" fill="#122d4a" stroke="#4feaff" stroke-opacity=".55" stroke-width="2"/>
