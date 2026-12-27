@@ -47,7 +47,7 @@ I'm currently focusing on programming, computer vision, and mobile application d
       <p>تشمل تحليل الوجه، والمحاكاة الهندسية، وفحص الجودة، والتوصيات الذكية.</p>
       <p><sub>الحالة: قيد التطوير.</sub></p>
       <p align="center">
-        <a href="https://github.com/Afnnabdo101/optical-ai"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=388BFD" alt="Open OPTICAL AI repository"></a>
+        <a href="https://github.com/Afnnabdo101/optical-ai"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-EXPLORE-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=38BDF8" alt="Open OPTICAL AI repository"></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -59,7 +59,7 @@ I'm currently focusing on programming, computer vision, and mobile application d
       <p><sub>الحالة: جاري التطوير.</sub></p>
       <p><sub>HTML · CSS · JavaScript · Flutter (مخطط)</sub></p>
       <p align="center">
-        <a href="https://afnnabdo101.github.io/AFNOVA/"><img src="https://img.shields.io/badge/TRY_LIVE_DEMO-OPEN-0D1117?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0D1117&color=BC8CFF" alt="Try AFNOVA live demo"></a>
+        <a href="https://afnnabdo101.github.io/AFNOVA/"><img src="https://img.shields.io/badge/TRY_LIVE_DEMO-OPEN-0D1117?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0D1117&color=A78BFA" alt="Try AFNOVA live demo"></a>
         <a href="https://github.com/Afnnabdo101/AFNOVA"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=388BFD" alt="Open AFNOVA repository"></a>
       </p>
     </td>
