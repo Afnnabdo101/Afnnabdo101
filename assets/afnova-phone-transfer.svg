@@ -20,7 +20,7 @@
  <path d="M631 180h48l-24-24zM655 180v56m-24 0h48l-24 24z" fill="none" stroke="#F4A261" stroke-width="6" stroke-linejoin="round"/>
 </g>
 <g fill="none" stroke-linecap="round" filter="url(#glow)">
- <path d="M354 180H542" stroke="#5cecff" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;-66" dur="1.4s" repeatCount="indefinite"/></path>
+ <path d="M354 180H542" stroke="#F4A261" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;-66" dur="1.4s" repeatCount="indefinite"/></path>
  <path d="M542 265H354" stroke="#c48aff" stroke-width="7" stroke-dasharray="15 18"><animate attributeName="stroke-dashoffset" values="0;66" dur="1.4s" repeatCount="indefinite"/></path>
  <path d="M523 163l22 17-22 17M373 248l-22 17 22 17" stroke="#8bf5ff" stroke-width="5"/>
 </g>
